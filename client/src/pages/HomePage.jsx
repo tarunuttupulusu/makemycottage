@@ -241,19 +241,19 @@ const HomePage = () => {
       </section>
 
       {/* =========================================================================
-          04 — VALUES SECTION (Bildora Interactive Scroll Timeline)
+          04 — THE CONSTRUCTION JOURNEY (Bildora Interactive Scroll Timeline)
       ========================================================================= */}
       <section className="py-20 md:py-32 px-4 sm:px-6 md:px-10 max-w-7xl mx-auto border-t border-[#e3e3de]">
         <div className="text-center max-w-3xl mx-auto mb-16 md:mb-24 px-4">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#e3e3de] text-xs font-semibold text-[#141517] mb-6 shadow-sm">
             <span className="w-1.5 h-1.5 rounded-full bg-[#ff4b18]" />
-            <span>Values</span>
+            <span>The Construction Journey</span>
           </div>
           <h2 className="font-sans text-3xl sm:text-5xl md:text-6xl text-[#1E2530] font-normal leading-[1.1] mb-6 tracking-tight">
-            Built on Values. Driven by Quality.
+            From Groundwork to Your Finished Cottage.
           </h2>
           <p className="text-base sm:text-lg text-[#555] font-light leading-relaxed max-w-2xl mx-auto">
-            We combine honest communication, thoughtful planning, and dependable craftsmanship to deliver construction projects that stand strong and create lasting value.
+            A transparent look into our 6-stage construction process—combining precision pre-engineering, seasoned timber joinery, and turnkey execution.
           </p>
         </div>
 

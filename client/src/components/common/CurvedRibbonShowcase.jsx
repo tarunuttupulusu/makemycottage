@@ -400,30 +400,30 @@ export const CurvedRibbonShowcase = () => {
       {/* 3. Foreground Editorial Content & Headline */}
       <div className="relative z-20 max-w-4xl mx-auto px-4 sm:px-6 text-center mt-[370px] sm:mt-[400px] md:mt-[430px]">
         {/* Big Editorial Headline */}
-        <h2 className="font-heading font-serif text-4xl sm:text-6xl md:text-7xl lg:text-[5.2rem] font-normal tracking-tight text-[#141517] leading-[1.0] mb-6">
-          The picture in your head,<br />by lunch.
+        <h2 className="font-heading font-serif text-4xl sm:text-6xl md:text-7xl lg:text-[5.2rem] font-normal tracking-tight text-[#141517] leading-[1.05] mb-6">
+          You dream it.<br />We build it.
         </h2>
 
         {/* Subtitle */}
         <p className="font-body text-sm sm:text-base md:text-lg text-[#666] font-light max-w-xl mx-auto leading-relaxed mb-10">
-          Start on the free plan, bring a real brief, and see the first take.
+          From private countryside farmhouses to luxury resort chalets, we bring your architectural vision to life with precision timber engineering and enduring craftsmanship.
         </p>
 
         {/* CTA Button Duo */}
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4">
-          <a
-            href="#contact"
+          <Link
+            to="/contact"
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-xl bg-[#141517] text-white hover:bg-black text-sm font-medium tracking-wide shadow-lg hover:shadow-xl hover:scale-[1.02] active:scale-[0.98] transition-all duration-200 group cursor-pointer"
           >
-            <span>Start creating for free</span>
+            <span>Start Your Project</span>
             <HiArrowNarrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1" />
-          </a>
+          </Link>
 
           <Link
             to="/projects"
             className="w-full sm:w-auto inline-flex items-center justify-center px-7 py-3.5 rounded-xl bg-white border border-[#e3e3de] text-[#141517] hover:bg-[#f3f2ef] hover:border-[#d4d4d0] text-sm font-medium tracking-wide shadow-sm hover:scale-[1.02] active:scale-[0.98] transition-all duration-200"
           >
-            See plans
+            Explore Portfolio
           </Link>
         </div>
       </div>

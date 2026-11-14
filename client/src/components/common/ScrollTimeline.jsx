@@ -8,51 +8,63 @@ gsap.registerPlugin(ScrollTrigger);
 const VALUES_DATA = [
   {
     num: '01',
-    category: 'Quality First',
-    title: 'Custom Architecture',
-    desc: 'Every project begins with your unique vision and landscape topography. We combine honest communication and precision craftsmanship to build homes that stand strong.',
+    category: 'Groundwork & Plinth',
+    stage: 'Stage 01 — Site Foundation',
+    title: 'Engineered Foundation & Plinth',
+    desc: 'Every cottage begins with thorough site contour mapping and ground preparation. We cast reinforced RCC plinths or elevated stone piers with integrated anti-termite barriers, ensuring a solid, moisture-sealed base tailored to the natural terrain.',
+    specs: ['Site Contour Mapping', 'Anti-Termite Protection', 'RCC / Stone Pier Plinth'],
     image: '/images/wooden-homes-showcase.jpg',
-    alt: 'Handcrafted luxury wooden home built by Make My Cottage',
+    alt: 'MakeMyCottage Stage 01 - Engineered Foundation and Plinth Construction',
   },
   {
     num: '02',
-    category: 'Reliability',
-    title: 'Reliable Partnership',
-    desc: 'From conversation to delivery, we ensure clear communication, dependable scheduling, and promises kept at every milestone.',
+    category: 'Timber Framework',
+    stage: 'Stage 02 — Structural Skeleton',
+    title: 'Precision Timber Post & Beam Skeleton',
+    desc: 'Our engineers erect the structural post-and-beam framework using seasoned, treated structural timber. Beams and columns are precision-notched for an interlocking fit, delivering high load-bearing capacity and natural structural resilience.',
+    specs: ['Seasoned Structural Timber', 'Interlocking Notched Joints', 'Precision Frame Assembly'],
     image: '/images/cottage-homes-showcase.jpg',
-    alt: 'Custom timber cottage home built by Make My Cottage',
+    alt: 'MakeMyCottage Stage 02 - Precision Timber Framework Assembly',
   },
   {
     num: '03',
-    category: 'Precision',
-    title: 'Every Detail Matters',
-    desc: 'Thoughtful planning and precise execution ensure quality at every stage of construction, from interlocking timber joinery to weatherproof finishes.',
+    category: 'Enclosure & Decking',
+    stage: 'Stage 03 — Walls & Decking',
+    title: 'Interlocking Wall Panels & Verandahs',
+    desc: 'Precision tongue-and-groove timber wall profiles assemble cleanly on-site without messy wet masonry. Breathable weather barriers and expansive outdoor verandahs are integrated to blend indoor comfort with open-air scenic living.',
+    specs: ['Tongue-and-Groove Joinery', 'Vapor & Weather Barrier', 'Panoramic Timber Decks'],
     image: '/images/resort-cottages-showcase.jpg',
-    alt: 'Precision engineered resort cottage built by Make My Cottage',
+    alt: 'MakeMyCottage Stage 03 - Solid Timber Wall Enclosure and Verandah Deck',
   },
   {
     num: '04',
-    category: 'Integrity',
-    title: 'Built on Integrity',
-    desc: 'Strong projects begin with honest relationships, transparent pricing, and doing things right from foundation to key handover.',
+    category: 'Roof Architecture',
+    stage: 'Stage 04 — Weatherproof Roof',
+    title: 'Engineered Truss Roof & Shingles',
+    desc: 'High-pitch structural timber roof trusses are secured and lined with waterproof roofing underlayment. Finished with architectural weather-resistant shingles, the roof system is built to handle heavy monsoon downpours and intense sun.',
+    specs: ['Structural Timber Trusses', 'Waterproof Underlayment', 'Architectural Shingles'],
     image: '/images/farm-houses-showcase.jpg',
-    alt: 'Turnkey timber farmhouse built by Make My Cottage',
+    alt: 'MakeMyCottage Stage 04 - Weatherproof Timber Truss Roof and Shingle Installation',
   },
   {
     num: '05',
-    category: 'Innovation',
-    title: 'Better Building',
-    desc: 'We use modern techniques and practical solutions to make construction more efficient.',
+    category: 'Interiors & MEP',
+    stage: 'Stage 05 — Fitouts & Insulation',
+    title: 'Thermal Insulation & Concealed Utilities',
+    desc: 'Dense thermal and acoustic insulation is fitted inside wall and ceiling cavities for year-round interior comfort. Fire-retardant electrical conduits, plumbing lines, and toughened double-glazed glass windows are seamlessly embedded.',
+    specs: ['Thermal & Sound Insulation', 'Concealed MEP Conduits', 'Double-Glazed Energy Glass'],
     image: '/images/prefabricated-homes-showcase.jpg',
-    alt: 'Modern prefabricated timber structure by Make My Cottage',
+    alt: 'MakeMyCottage Stage 05 - Thermal Insulation and Concealed Utility Installation',
   },
   {
     num: '06',
-    category: 'Craftsmanship',
-    title: 'Expertise in Every Detail',
-    desc: "Our skilled team brings experience and craftsmanship to every project, creating spaces you're proud of.",
+    category: 'Turnkey Handover',
+    stage: 'Stage 06 — Final Handover',
+    title: 'Final Protective Polish & Key Handover',
+    desc: 'Protective weather-resistant sealants and natural finishes are hand-applied to highlight the authentic timber grain. Following a thorough quality walkthrough, we hand over the keys to your ready-to-live wooden cottage.',
+    specs: ['Protective Wood Finish', 'Thorough Quality Walkthrough', 'Ready-to-Live Turnkey Handover'],
     image: '/images/custom-structures-showcase.jpg',
-    alt: 'Master artisan woodworking craftsmanship by Make My Cottage',
+    alt: 'MakeMyCottage Stage 06 - Completed Luxury Wooden Cottage Turnkey Handover',
   },
 ];
 
@@ -347,15 +359,29 @@ const ScrollTimeline = () => {
                   ref={(el) => (cardRefs.current[idx] = el)}
                   className="w-full md:w-[44%] lg:w-[42%] pl-14 md:pl-0 md:pr-4"
                 >
-                  <div className="text-xs uppercase tracking-widest text-[#555] font-semibold mb-2">
-                    {item.num} — {item.category}
+                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#f4f3ef] border border-[#e3e3de] text-xs font-semibold text-[#1E2530] mb-3 shadow-xs">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#ff4b18]" />
+                    <span className="tracking-wider uppercase">{item.stage}</span>
                   </div>
-                  <h3 className="font-sans text-2xl sm:text-3xl md:text-4xl text-[#1E2530] font-normal leading-tight mb-3 tracking-tight">
+                  <h3 className="font-sans text-2xl sm:text-3xl lg:text-[2rem] text-[#1E2530] font-normal leading-[1.2] mb-3 tracking-tight">
                     {item.title}
                   </h3>
-                  <p className="text-sm sm:text-base text-[#666] font-light leading-relaxed mb-5">
+                  <p className="text-sm sm:text-[15px] text-[#555] font-normal leading-relaxed mb-4">
                     {item.desc}
                   </p>
+                  {item.specs && item.specs.length > 0 && (
+                    <div className="flex flex-wrap gap-2 mb-5">
+                      {item.specs.map((spec, sIdx) => (
+                        <span
+                          key={sIdx}
+                          className="inline-flex items-center text-[11px] font-medium px-2.5 py-1 rounded-md bg-[#faf9f5] border border-[#e3e3de] text-[#444]"
+                        >
+                          <span className="w-1 h-1 rounded-full bg-[#ff4b18] mr-1.5 opacity-70" />
+                          {spec}
+                        </span>
+                      ))}
+                    </div>
+                  )}
                   <div className="timeline-image-wrap aspect-[4/3] w-full">
                     <img
                       src={item.image}
@@ -375,15 +401,29 @@ const ScrollTimeline = () => {
                   ref={(el) => (cardRefs.current[idx] = el)}
                   className="w-full md:w-[44%] lg:w-[42%] pl-14 md:pl-0 md:pl-4"
                 >
-                  <div className="text-xs uppercase tracking-widest text-[#555] font-semibold mb-2">
-                    {item.num} — {item.category}
+                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#f4f3ef] border border-[#e3e3de] text-xs font-semibold text-[#1E2530] mb-3 shadow-xs">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#ff4b18]" />
+                    <span className="tracking-wider uppercase">{item.stage}</span>
                   </div>
-                  <h3 className="font-sans text-2xl sm:text-3xl md:text-4xl text-[#1E2530] font-normal leading-tight mb-3 tracking-tight">
+                  <h3 className="font-sans text-2xl sm:text-3xl lg:text-[2rem] text-[#1E2530] font-normal leading-[1.2] mb-3 tracking-tight">
                     {item.title}
                   </h3>
-                  <p className="text-sm sm:text-base text-[#666] font-light leading-relaxed mb-5">
+                  <p className="text-sm sm:text-[15px] text-[#555] font-normal leading-relaxed mb-4">
                     {item.desc}
                   </p>
+                  {item.specs && item.specs.length > 0 && (
+                    <div className="flex flex-wrap gap-2 mb-5">
+                      {item.specs.map((spec, sIdx) => (
+                        <span
+                          key={sIdx}
+                          className="inline-flex items-center text-[11px] font-medium px-2.5 py-1 rounded-md bg-[#faf9f5] border border-[#e3e3de] text-[#444]"
+                        >
+                          <span className="w-1 h-1 rounded-full bg-[#ff4b18] mr-1.5 opacity-70" />
+                          {spec}
+                        </span>
+                      ))}
+                    </div>
+                  )}
                   <div className="timeline-image-wrap aspect-[4/3] w-full">
                     <img
                       src={item.image}
