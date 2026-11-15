@@ -9,18 +9,18 @@ import { BUSINESS_INFO } from '../utils/constants';
 const nextSteps = [
   {
     num: '01',
-    title: 'Your enquiry is reviewed',
-    description: 'Within hours, your inquiry reaches a project manager who reviews it.'
+    title: 'Site & Brief Review',
+    description: 'We review your land location, terrain, and building requirements.'
   },
   {
     num: '02',
-    title: 'Discovery call scheduled',
-    description: 'A 20-minute call to align your project with our expert construction team.'
+    title: 'Direct Consultation',
+    description: 'A focused discussion with our engineering team on layouts, wood selection, and budget.'
   },
   {
     num: '03',
-    title: 'Written project summary',
-    description: 'Written summary: scope, feasibility, and clear next steps within two business days.'
+    title: 'Concept & Cost Estimate',
+    description: 'You receive preliminary floor plans, timber specifications, and transparent costing.'
   }
 ];
 
@@ -158,7 +158,7 @@ const ContactPage = () => {
               </h1>
 
               <p className="text-base sm:text-lg text-[#504732] leading-relaxed mb-12 max-w-md font-normal">
-                We read every enquiry personally. Reaching out costs you nothing yet.
+                Share your vision or land details. We review every project personally.
               </p>
 
               {/* Direct Details Stack */}
