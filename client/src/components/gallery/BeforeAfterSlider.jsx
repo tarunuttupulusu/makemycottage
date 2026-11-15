@@ -26,7 +26,7 @@ const BeforeAfterSlider = ({
     if (!containerRef.current) return;
     const rect = containerRef.current.getBoundingClientRect();
     const x = clientX - rect.left;
-    const percentage = Math.max(0, Math.min(100, (x / rect.width) * 100));
+    const percentage = Math.max(5, Math.min(95, (x / rect.width) * 100));
     setSliderPosition(percentage);
   }, []);
 
@@ -78,10 +78,6 @@ const BeforeAfterSlider = ({
     setIsDragging(false);
   };
 
-  // Label visibility logic:
-  const showBeforeBadge = sliderPosition >= 22;
-  const showAfterBadge = sliderPosition <= 78;
-
   return (
     <div className={`group relative rounded-2xl sm:rounded-[26px] overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 border border-black/10 hover:border-black/20 bg-neutral-900 ${className}`}>
       {/* Slider Visual Container with 16:9 widescreen aspect ratio and touchAction: none */}
@@ -124,31 +120,9 @@ const BeforeAfterSlider = ({
           />
         </div>
 
-        {/* Subtle Edge Gradients for badge contrast */}
-        <div className="absolute top-0 left-0 right-0 h-16 bg-gradient-to-b from-black/40 via-black/10 to-transparent pointer-events-none" />
-        <div className="absolute bottom-0 left-0 right-0 h-14 bg-gradient-to-t from-black/40 via-black/10 to-transparent pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-
-        {/* Before Badge (Left) - hides when slider moves to the left */}
-        <div
-          className={`absolute top-3 left-3 pointer-events-none z-10 transition-all duration-300 ${
-            showBeforeBadge ? 'opacity-100 scale-100' : 'opacity-0 scale-90'
-          }`}
-        >
-          <span className="inline-flex items-center px-3 py-1 rounded-full text-[10px] sm:text-[11px] font-medium tracking-[0.14em] uppercase bg-black/60 text-white/95 backdrop-blur-md shadow-lg border border-white/20">
-            {beforeLabel}
-          </span>
-        </div>
-
-        {/* After Badge (Right) - hides when slider moves to the right */}
-        <div
-          className={`absolute top-3 right-3 pointer-events-none z-10 transition-all duration-300 ${
-            showAfterBadge ? 'opacity-100 scale-100' : 'opacity-0 scale-90'
-          }`}
-        >
-          <span className="inline-flex items-center px-3 py-1 rounded-full text-[10px] sm:text-[11px] font-medium tracking-[0.14em] uppercase bg-black/60 text-white/95 backdrop-blur-md shadow-lg border border-white/20">
-            {afterLabel}
-          </span>
-        </div>
+        {/* Subtle Ambient Vignettes for Contrast */}
+        <div className="absolute top-0 left-0 right-0 h-16 bg-gradient-to-b from-black/35 via-black/10 to-transparent pointer-events-none" />
+        <div className="absolute bottom-0 left-0 right-0 h-14 bg-gradient-to-t from-black/35 via-black/10 to-transparent pointer-events-none" />
 
         {/* Fullscreen / Lightbox Trigger Button */}
         {onOpenLightbox && (
@@ -173,33 +147,40 @@ const BeforeAfterSlider = ({
           </button>
         )}
 
-        {/* Drag Hint overlay on hover */}
-        <div className="absolute bottom-3 left-3 pointer-events-none z-10 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-y-1 group-hover:translate-y-0">
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[10px] tracking-wider uppercase font-medium bg-black/55 text-white/90 backdrop-blur-md border border-white/20 shadow-md">
-            <span>‹</span> Drag to Compare <span>›</span>
-          </span>
-        </div>
-
         {/* Vertical Divider Line with Glow */}
         <div
-          className="absolute top-0 bottom-0 w-[2px] bg-white shadow-[0_0_12px_rgba(0,0,0,0.6)] z-20 pointer-events-none transition-none"
+          className="absolute top-0 bottom-0 w-[2px] bg-white shadow-[0_0_14px_rgba(0,0,0,0.65)] z-20 pointer-events-none transition-none"
           style={{ left: `${sliderPosition}%` }}
         >
-          {/* Centered Circular Handle Knob */}
+          {/* Integrated Floating Capsule Handle: [ ‹ BEFORE | AFTER › ] */}
           <div
-            className={`absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white text-[#141517] shadow-[0_4px_24px_rgba(0,0,0,0.35)] border border-white/80 flex items-center justify-center transition-all duration-200 ${
-              isDragging
-                ? 'scale-110 shadow-2xl ring-4 ring-white/35'
-                : 'group-hover:scale-105 group-hover:shadow-xl'
+            className={`absolute top-1/2 -translate-y-1/2 -translate-x-1/2 z-30 select-none pointer-events-none transition-transform duration-200 ${
+              isDragging ? 'scale-105 shadow-2xl' : 'group-hover:scale-[1.03]'
             }`}
           >
-            <div className="flex items-center justify-center gap-0.5 text-neutral-800">
-              <svg className="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.5} strokeLinecap="round" strokeLinejoin="round">
-                <polyline points="15 18 9 12 15 6" />
-              </svg>
-              <svg className="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.5} strokeLinecap="round" strokeLinejoin="round">
-                <polyline points="9 18 15 12 9 6" />
-              </svg>
+            <div className="flex items-center gap-1 sm:gap-1.5 px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-full bg-white/95 text-[#141517] shadow-[0_6px_28px_rgba(0,0,0,0.4),0_0_0_1px_rgba(255,255,255,0.85)] backdrop-blur-md border border-white/80 whitespace-nowrap">
+              {/* Left Chevron & BEFORE */}
+              <div className="flex items-center gap-1">
+                <svg className="w-3 h-3 text-[#141517]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.8}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M15 19l-7-7 7-7" />
+                </svg>
+                <span className="text-[9px] sm:text-[10px] font-bold tracking-[0.14em] uppercase text-[#141517]">
+                  {beforeLabel}
+                </span>
+              </div>
+
+              {/* Sleek Vertical Separator Line */}
+              <span className="w-[1px] h-3 bg-black/25 mx-0.5" />
+
+              {/* AFTER & Right Chevron */}
+              <div className="flex items-center gap-1">
+                <span className="text-[9px] sm:text-[10px] font-bold tracking-[0.14em] uppercase text-[#141517]">
+                  {afterLabel}
+                </span>
+                <svg className="w-3 h-3 text-[#141517]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.8}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
+                </svg>
+              </div>
             </div>
           </div>
         </div>

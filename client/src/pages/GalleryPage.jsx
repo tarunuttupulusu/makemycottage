@@ -406,42 +406,36 @@ const GalleryPage = () => {
                     />
                   </div>
 
-                  {/* Floating Badges */}
-                  {/* Before Badge (Left) - hides when slider moved towards the left */}
-                  <div
-                    className={`absolute top-4 left-4 z-20 pointer-events-none transition-all duration-300 ${
-                      lightboxPosition >= 22 ? 'opacity-100 scale-100' : 'opacity-0 scale-90'
-                    }`}
-                  >
-                    <span className="inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-medium tracking-[0.14em] uppercase bg-black/60 text-white/95 backdrop-blur-md shadow-lg border border-white/20">
-                      BEFORE
-                    </span>
-                  </div>
-
-                  {/* After Badge (Right) - hides when slider moved towards the right */}
-                  <div
-                    className={`absolute top-4 right-4 z-20 pointer-events-none transition-all duration-300 ${
-                      lightboxPosition <= 78 ? 'opacity-100 scale-100' : 'opacity-0 scale-90'
-                    }`}
-                  >
-                    <span className="inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-medium tracking-[0.14em] uppercase bg-black/60 text-white/95 backdrop-blur-md shadow-lg border border-white/20">
-                      AFTER
-                    </span>
-                  </div>
-
-                  {/* Divider Line in Lightbox */}
+                  {/* Divider Line in Lightbox with Integrated Floating Capsule */}
                   <div
                     className="absolute top-0 bottom-0 w-[2px] bg-white shadow-[0_0_15px_rgba(0,0,0,0.8)] z-30 pointer-events-none"
                     style={{ left: `${lightboxPosition}%` }}
                   >
-                    <div className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-11 h-11 rounded-full bg-white text-[#141517] shadow-[0_4px_25px_rgba(0,0,0,0.4)] border border-white/80 flex items-center justify-center">
-                      <div className="flex items-center justify-center gap-0.5 text-neutral-800">
-                        <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.5} strokeLinecap="round" strokeLinejoin="round">
-                          <polyline points="15 18 9 12 15 6" />
-                        </svg>
-                        <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.5} strokeLinecap="round" strokeLinejoin="round">
-                          <polyline points="9 18 15 12 9 6" />
-                        </svg>
+                    {/* Integrated Floating Capsule Handle: [ ‹ BEFORE | AFTER › ] */}
+                    <div className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 select-none pointer-events-none">
+                      <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-white/95 text-[#141517] shadow-[0_6px_32px_rgba(0,0,0,0.45),0_0_0_1px_rgba(255,255,255,0.9)] backdrop-blur-md border border-white/80 whitespace-nowrap">
+                        {/* Left Chevron & BEFORE */}
+                        <div className="flex items-center gap-1.5">
+                          <svg className="w-3.5 h-3.5 text-[#141517]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.8}>
+                            <path strokeLinecap="round" strokeLinejoin="round" d="M15 19l-7-7 7-7" />
+                          </svg>
+                          <span className="text-xs font-bold tracking-[0.14em] uppercase text-[#141517]">
+                            {currentProject.beforeLabel || 'BEFORE'}
+                          </span>
+                        </div>
+
+                        {/* Vertical Separator Line */}
+                        <span className="w-[1px] h-3.5 bg-black/25 mx-1" />
+
+                        {/* AFTER & Right Chevron */}
+                        <div className="flex items-center gap-1.5">
+                          <span className="text-xs font-bold tracking-[0.14em] uppercase text-[#141517]">
+                            {currentProject.afterLabel || 'AFTER'}
+                          </span>
+                          <svg className="w-3.5 h-3.5 text-[#141517]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.8}>
+                            <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
+                          </svg>
+                        </div>
                       </div>
                     </div>
                   </div>
