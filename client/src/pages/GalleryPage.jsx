@@ -11,7 +11,7 @@ import { pauseAllGalleryVideos } from '../components/gallery/galleryVideoManager
 import GalleryHeroImage from '../components/gallery/GalleryHeroImage';
 import OurProjectsCard from '../components/gallery/OurProjectsCard';
 
-const categories = ['All', 'Videos', 'Homes', 'Cottages', 'Interiors', 'Outdoor', 'Details'];
+const categories = ['All', 'Videos'];
 
 const GalleryPage = () => {
   const [activeCategory, setActiveCategory] = useState('All');
@@ -50,11 +50,9 @@ const GalleryPage = () => {
     return `${h}px`;
   });
 
-  const filteredProjects = activeCategory === 'All'
-    ? galleryProjects
-    : activeCategory === 'Videos'
-      ? galleryProjects.filter((item) => item.type === 'video')
-      : galleryProjects.filter((item) => item.category === activeCategory);
+  const filteredProjects = activeCategory === 'Videos'
+    ? galleryProjects.filter((item) => item.type === 'video')
+    : galleryProjects;
 
   const openLightbox = (index) => {
     pauseAllGalleryVideos();
@@ -208,16 +206,10 @@ const GalleryPage = () => {
             className="flex items-center gap-2.5 sm:gap-3 overflow-x-auto pb-3 mb-8 sm:mb-10 no-scrollbar border-b border-gray-100/80"
           >
             {categories.map((category) => {
-              const displayName = category === 'All' 
-                ? 'All Images' 
-                : category === 'Videos'
-                  ? 'Videos'
-                  : category;
+              const displayName = category === 'All' ? 'All Images' : 'Videos';
               const count = category === 'All' 
                 ? galleryProjects.length 
-                : category === 'Videos'
-                  ? galleryProjects.filter(p => p.type === 'video').length
-                  : galleryProjects.filter(p => p.category === category).length;
+                : galleryProjects.filter(p => p.type === 'video').length;
 
               return (
                 <button
