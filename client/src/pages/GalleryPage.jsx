@@ -410,10 +410,10 @@ const GalleryPage = () => {
                   {/* Before Badge (Left) - hides when slider moved towards the left */}
                   <div
                     className={`absolute top-4 left-4 z-20 pointer-events-none transition-all duration-300 ${
-                      lightboxPosition >= 25 ? 'opacity-100 scale-100' : 'opacity-0 scale-90'
+                      lightboxPosition >= 22 ? 'opacity-100 scale-100' : 'opacity-0 scale-90'
                     }`}
                   >
-                    <span className="px-2.5 py-1 rounded text-[11px] font-semibold tracking-wider uppercase bg-charcoal/85 text-white border border-white/15 backdrop-blur-md shadow-md">
+                    <span className="inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-medium tracking-[0.14em] uppercase bg-black/60 text-white/95 backdrop-blur-md shadow-lg border border-white/20">
                       BEFORE
                     </span>
                   </div>
@@ -421,21 +421,28 @@ const GalleryPage = () => {
                   {/* After Badge (Right) - hides when slider moved towards the right */}
                   <div
                     className={`absolute top-4 right-4 z-20 pointer-events-none transition-all duration-300 ${
-                      lightboxPosition <= 75 ? 'opacity-100 scale-100' : 'opacity-0 scale-90'
+                      lightboxPosition <= 78 ? 'opacity-100 scale-100' : 'opacity-0 scale-90'
                     }`}
                   >
-                    <span className="px-2.5 py-1 rounded text-[11px] font-semibold tracking-wider uppercase bg-[#b87355] text-white border border-white/20 backdrop-blur-md shadow-md">
+                    <span className="inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-medium tracking-[0.14em] uppercase bg-black/60 text-white/95 backdrop-blur-md shadow-lg border border-white/20">
                       AFTER
                     </span>
                   </div>
 
                   {/* Divider Line in Lightbox */}
                   <div
-                    className="absolute top-0 bottom-0 w-0.5 bg-white shadow-[0_0_15px_rgba(0,0,0,0.8)] z-30 pointer-events-none"
+                    className="absolute top-0 bottom-0 w-[2px] bg-white shadow-[0_0_15px_rgba(0,0,0,0.8)] z-30 pointer-events-none"
                     style={{ left: `${lightboxPosition}%` }}
                   >
-                    <div className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-11 h-11 rounded-full bg-white text-charcoal shadow-2xl border-2 border-primary-400 flex items-center justify-center">
-                      <ArrowLeftRight className="w-5 h-5 text-charcoal" />
+                    <div className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-11 h-11 rounded-full bg-white text-[#141517] shadow-[0_4px_25px_rgba(0,0,0,0.4)] border border-white/80 flex items-center justify-center">
+                      <div className="flex items-center justify-center gap-0.5 text-neutral-800">
+                        <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.5} strokeLinecap="round" strokeLinejoin="round">
+                          <polyline points="15 18 9 12 15 6" />
+                        </svg>
+                        <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.5} strokeLinecap="round" strokeLinejoin="round">
+                          <polyline points="9 18 15 12 9 6" />
+                        </svg>
+                      </div>
                     </div>
                   </div>
                 </div>

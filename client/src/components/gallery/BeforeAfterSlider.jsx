@@ -79,14 +79,11 @@ const BeforeAfterSlider = ({
   };
 
   // Label visibility logic:
-  // When in middle (25% to 75%): both labels show.
-  // When moved to left (< 25%): only After label shows.
-  // When moved to right (> 75%): only Before label shows.
-  const showBeforeBadge = sliderPosition >= 25;
-  const showAfterBadge = sliderPosition <= 75;
+  const showBeforeBadge = sliderPosition >= 22;
+  const showAfterBadge = sliderPosition <= 78;
 
   return (
-    <div className={`group relative rounded-2xl sm:rounded-[22px] overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border-2 border-charcoal/25 hover:border-charcoal/50 bg-charcoal/5 ${className}`}>
+    <div className={`group relative rounded-2xl sm:rounded-[26px] overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 border border-black/10 hover:border-black/20 bg-neutral-900 ${className}`}>
       {/* Slider Visual Container with 16:9 widescreen aspect ratio and touchAction: none */}
       <div
         ref={containerRef}
@@ -99,7 +96,7 @@ const BeforeAfterSlider = ({
         onTouchEnd={handleTouchEnd}
         onTouchCancel={handleTouchEnd}
         style={{ touchAction: 'none' }}
-        className="relative aspect-[16/9] w-full overflow-hidden select-none cursor-ew-resize bg-charcoal/10 touch-none"
+        className="relative aspect-[16/9] w-full overflow-hidden select-none cursor-ew-resize bg-neutral-900 touch-none"
         role="region"
         aria-label={`Before and after comparison for ${title || 'project'}`}
       >
@@ -128,27 +125,28 @@ const BeforeAfterSlider = ({
         </div>
 
         {/* Subtle Edge Gradients for badge contrast */}
-        <div className="absolute top-0 left-0 right-0 h-12 bg-gradient-to-b from-charcoal/40 to-transparent pointer-events-none" />
+        <div className="absolute top-0 left-0 right-0 h-16 bg-gradient-to-b from-black/40 via-black/10 to-transparent pointer-events-none" />
+        <div className="absolute bottom-0 left-0 right-0 h-14 bg-gradient-to-t from-black/40 via-black/10 to-transparent pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
 
         {/* Before Badge (Left) - hides when slider moves to the left */}
         <div
-          className={`absolute top-2.5 left-2.5 pointer-events-none z-10 transition-all duration-300 ${
+          className={`absolute top-3 left-3 pointer-events-none z-10 transition-all duration-300 ${
             showBeforeBadge ? 'opacity-100 scale-100' : 'opacity-0 scale-90'
           }`}
         >
-          <span className="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-semibold tracking-wider uppercase bg-charcoal/85 text-white backdrop-blur-md shadow-sm border border-white/15">
-            BEFORE
+          <span className="inline-flex items-center px-3 py-1 rounded-full text-[10px] sm:text-[11px] font-medium tracking-[0.14em] uppercase bg-black/60 text-white/95 backdrop-blur-md shadow-lg border border-white/20">
+            {beforeLabel}
           </span>
         </div>
 
         {/* After Badge (Right) - hides when slider moves to the right */}
         <div
-          className={`absolute top-2.5 right-2.5 pointer-events-none z-10 transition-all duration-300 ${
+          className={`absolute top-3 right-3 pointer-events-none z-10 transition-all duration-300 ${
             showAfterBadge ? 'opacity-100 scale-100' : 'opacity-0 scale-90'
           }`}
         >
-          <span className="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-semibold tracking-wider uppercase bg-[#b87355] text-white backdrop-blur-md shadow-sm border border-white/20">
-            AFTER
+          <span className="inline-flex items-center px-3 py-1 rounded-full text-[10px] sm:text-[11px] font-medium tracking-[0.14em] uppercase bg-black/60 text-white/95 backdrop-blur-md shadow-lg border border-white/20">
+            {afterLabel}
           </span>
         </div>
 
@@ -167,7 +165,7 @@ const BeforeAfterSlider = ({
               e.preventDefault();
               onOpenLightbox();
             }}
-            className="absolute bottom-2.5 right-2.5 z-30 w-7 h-7 flex items-center justify-center rounded-full bg-charcoal/85 hover:bg-charcoal text-white hover:scale-110 active:scale-95 backdrop-blur-md transition-all duration-200 shadow-md cursor-pointer border border-white/20"
+            className="absolute bottom-3 right-3 z-30 w-8 h-8 flex items-center justify-center rounded-full bg-black/55 hover:bg-black/85 text-white hover:scale-110 active:scale-95 backdrop-blur-md transition-all duration-200 shadow-lg cursor-pointer border border-white/20 opacity-80 group-hover:opacity-100"
             title="Expand to Fullscreen"
             aria-label="Expand to Fullscreen"
           >
@@ -176,32 +174,33 @@ const BeforeAfterSlider = ({
         )}
 
         {/* Drag Hint overlay on hover */}
-        <div className="absolute bottom-2.5 left-2.5 pointer-events-none z-10 opacity-70 group-hover:opacity-100 transition-opacity duration-200">
-          <span className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded text-[9px] tracking-wide font-medium bg-black/40 text-white/90 backdrop-blur-sm">
-            <span>&larr;</span> Drag <span>&rarr;</span>
+        <div className="absolute bottom-3 left-3 pointer-events-none z-10 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-y-1 group-hover:translate-y-0">
+          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[10px] tracking-wider uppercase font-medium bg-black/55 text-white/90 backdrop-blur-md border border-white/20 shadow-md">
+            <span>‹</span> Drag to Compare <span>›</span>
           </span>
         </div>
 
-        {/* Vertical Divider Line */}
+        {/* Vertical Divider Line with Glow */}
         <div
-          className="absolute top-0 bottom-0 w-0.5 bg-white shadow-[0_0_8px_rgba(0,0,0,0.5)] z-20 pointer-events-none transition-none"
+          className="absolute top-0 bottom-0 w-[2px] bg-white shadow-[0_0_12px_rgba(0,0,0,0.6)] z-20 pointer-events-none transition-none"
           style={{ left: `${sliderPosition}%` }}
         >
           {/* Centered Circular Handle Knob */}
           <div
-            className={`absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-7 h-7 rounded-full bg-white text-charcoal shadow-md border-2 border-primary-400 flex items-center justify-center transition-transform duration-150 ${
-              isDragging ? 'scale-110 shadow-xl' : 'group-hover:scale-105'
+            className={`absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white text-[#141517] shadow-[0_4px_24px_rgba(0,0,0,0.35)] border border-white/80 flex items-center justify-center transition-all duration-200 ${
+              isDragging
+                ? 'scale-110 shadow-2xl ring-4 ring-white/35'
+                : 'group-hover:scale-105 group-hover:shadow-xl'
             }`}
           >
-            <svg
-              className="w-3.5 h-3.5 text-charcoal/80"
-              fill="none"
-              viewBox="0 0 24 24"
-              stroke="currentColor"
-              strokeWidth={2.5}
-            >
-              <path strokeLinecap="round" strokeLinejoin="round" d="M8 9l-3 3 3 3m8-6l3 3-3 3" />
-            </svg>
+            <div className="flex items-center justify-center gap-0.5 text-neutral-800">
+              <svg className="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.5} strokeLinecap="round" strokeLinejoin="round">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+              <svg className="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.5} strokeLinecap="round" strokeLinejoin="round">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </div>
           </div>
         </div>
 
