@@ -15,7 +15,8 @@ import CurvedRibbonShowcase from '../components/common/CurvedRibbonShowcase';
 import FAQSection from '../components/common/FAQSection';
 import { 
   BUSINESS_INFO, 
-  SERVICES 
+  SERVICES,
+  SERVICE_SPECS 
 } from '../utils/constants';
 
 export const VALUES = [
@@ -243,13 +244,13 @@ const HomePage = () => {
       {/* =========================================================================
           04 — THE CONSTRUCTION JOURNEY (Bildora Interactive Scroll Timeline)
       ========================================================================= */}
-      <section className="py-20 md:py-32 px-4 sm:px-6 md:px-10 max-w-7xl mx-auto border-t border-[#e3e3de]">
-        <div className="text-center max-w-3xl mx-auto mb-16 md:mb-24 px-4">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#e3e3de] text-xs font-semibold text-[#141517] mb-6 shadow-sm">
+      <section className="py-12 md:py-20 px-4 sm:px-6 md:px-10 max-w-7xl mx-auto border-t border-[#e3e3de]">
+        <div className="text-center max-w-3xl mx-auto mb-8 md:mb-12 px-4">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#e3e3de] text-xs font-semibold text-[#141517] mb-4 shadow-sm">
             <span className="w-1.5 h-1.5 rounded-full bg-[#ff4b18]" />
             <span>The Construction Journey</span>
           </div>
-          <h2 className="font-sans text-3xl sm:text-5xl md:text-6xl text-[#1E2530] font-normal leading-[1.1] mb-6 tracking-tight">
+          <h2 className="font-sans text-3xl sm:text-5xl md:text-6xl text-[#1E2530] font-normal leading-[1.1] mb-4 tracking-tight">
             From Groundwork to Your Finished Cottage.
           </h2>
           <p className="text-base sm:text-lg text-[#555] font-light leading-relaxed max-w-2xl mx-auto">
@@ -267,101 +268,138 @@ const HomePage = () => {
 
 
       {/* Service Details Modal */}
+      {/* Service Preview Modal (Single-Screen, Non-Scrolling Layout) */}
       <AnimatePresence>
         {selectedServiceModal && (
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-50 bg-black/80 backdrop-blur-md flex items-center justify-center p-4 sm:p-6"
+            className="fixed inset-0 z-50 bg-black/80 backdrop-blur-md flex items-center justify-center p-3 sm:p-5 md:p-6"
             onClick={() => setSelectedServiceModal(null)}
           >
             <motion.div
-              initial={{ scale: 0.95, opacity: 0, y: 20 }}
+              initial={{ scale: 0.95, opacity: 0, y: 16 }}
               animate={{ scale: 1, opacity: 1, y: 0 }}
-              exit={{ scale: 0.95, opacity: 0, y: 20 }}
+              exit={{ scale: 0.95, opacity: 0, y: 16 }}
               onClick={(e) => e.stopPropagation()}
-              className="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-[#e3e3de] p-6 sm:p-8 relative text-[#141517]"
+              className="bg-white rounded-3xl max-w-4xl w-full max-h-[92vh] overflow-y-auto md:overflow-hidden shadow-2xl border border-[#e3e3de] p-5 sm:p-6 md:p-7 relative text-[#141517]"
             >
+              {/* Close Button */}
               <button
                 onClick={() => setSelectedServiceModal(null)}
-                className="absolute top-6 right-6 w-9 h-9 rounded-full bg-black/5 hover:bg-black/10 flex items-center justify-center text-[#141517] transition-all"
+                className="absolute top-4 right-4 sm:top-5 sm:right-5 w-8 h-8 rounded-full bg-black/5 hover:bg-black/10 flex items-center justify-center text-[#141517] transition-all z-20"
                 aria-label="Close modal"
               >
-                <HiX className="w-5 h-5" />
+                <HiX className="w-4 h-4" />
               </button>
 
-              <div className="flex items-center gap-3 mb-4">
-                <span className="font-heading text-2xl text-accent-terracotta font-medium">
-                  {selectedServiceModal.num}
-                </span>
-                <span className="w-8 h-[1px] bg-black/15" />
-                <span className="text-xs uppercase tracking-widest text-[#888]">
-                  Turnkey Construction
-                </span>
-              </div>
-
-              <h3 className="font-heading text-3xl sm:text-4xl text-[#141517] uppercase mb-4">
-                {selectedServiceModal.title}
-              </h3>
-
-              <div className="rounded-2xl overflow-hidden aspect-[16/9] mb-6 bg-black/5 shadow-md">
-                <img
-                  src={selectedServiceModal.image}
-                  alt={selectedServiceModal.title}
-                  className="w-full h-full object-cover"
-                />
-              </div>
-
-              <p className="text-base text-[#555] font-light leading-relaxed mb-6">
-                {selectedServiceModal.description}
-              </p>
-
-              <div className="bg-[#f9f8f6] rounded-2xl p-5 mb-6 border border-[#e3e3de]/60 space-y-3">
-                <h4 className="text-xs uppercase tracking-wider font-semibold text-[#141517]">
-                  What&apos;s Included:
-                </h4>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-[#555]">
-                  <div className="flex items-center gap-2">
-                    <span className="w-1.5 h-1.5 rounded-full bg-accent-terracotta" />
-                    <span>Custom 3D Architectural Blueprint</span>
+              <div className="grid grid-cols-1 md:grid-cols-12 gap-5 lg:gap-6 items-stretch">
+                {/* Left Column: Image Showcase & Quick Stats */}
+                <div className="md:col-span-5 flex flex-col justify-between">
+                  <div className="rounded-2xl overflow-hidden bg-black/5 shadow-sm border border-[#e3e3de]/60 h-44 sm:h-52 md:h-[220px] lg:h-[240px] relative">
+                    <img
+                      src={selectedServiceModal.image}
+                      alt={selectedServiceModal.title}
+                      className="w-full h-full object-cover"
+                    />
                   </div>
-                  <div className="flex items-center gap-2">
-                    <span className="w-1.5 h-1.5 rounded-full bg-accent-terracotta" />
-                    <span>100% Termite Treated Timber</span>
+
+                  {/* Desktop Quick Specs Snapshot (Timeline & Warranty) */}
+                  {SERVICE_SPECS && SERVICE_SPECS[selectedServiceModal.id] && (
+                    <div className="hidden md:grid grid-cols-2 gap-2 mt-3 text-[11px]">
+                      <div className="bg-[#f9f8f6] p-2.5 rounded-xl border border-[#e3e3de]/60">
+                        <span className="block text-[9px] uppercase tracking-wider text-[#999] font-medium">Timeline</span>
+                        <span className="font-semibold text-[#141517] text-xs">{SERVICE_SPECS[selectedServiceModal.id].leadTime}</span>
+                      </div>
+                      <div className="bg-[#f9f8f6] p-2.5 rounded-xl border border-[#e3e3de]/60">
+                        <span className="block text-[9px] uppercase tracking-wider text-[#999] font-medium">Warranty</span>
+                        <span className="font-semibold text-[#141517] text-xs">{SERVICE_SPECS[selectedServiceModal.id].warranty}</span>
+                      </div>
+                    </div>
+                  )}
+                </div>
+
+                {/* Right Column: Architectural Info & Inclusions */}
+                <div className="md:col-span-7 flex flex-col justify-between pr-0 md:pr-4">
+                  <div>
+                    <div className="flex items-center gap-2.5 mb-1.5">
+                      <span className="font-sans text-xl text-[#ff4b18] font-light">
+                        {selectedServiceModal.num}
+                      </span>
+                      <span className="w-6 h-[1px] bg-black/15" />
+                      <span className="text-[10px] sm:text-[11px] uppercase tracking-widest text-[#888] font-medium font-sans">
+                        Turnkey Construction
+                      </span>
+                    </div>
+
+                    <h3 className="font-sans text-2xl sm:text-3xl text-[#141517] font-medium tracking-tight mb-2">
+                      {selectedServiceModal.title}
+                    </h3>
+
+                    <p className="text-xs sm:text-sm text-[#555] font-light leading-relaxed mb-3">
+                      {selectedServiceModal.description}
+                    </p>
+
+                    {/* Deliverables / Inclusions Box */}
+                    <div className="bg-[#f9f8f6] rounded-xl p-3 sm:p-3.5 mb-4 border border-[#e3e3de]/70 space-y-2">
+                      <h4 className="text-[10px] sm:text-[11px] uppercase tracking-wider font-semibold text-[#141517]">
+                        Technical Deliverables:
+                      </h4>
+                      <div className="space-y-1.5 text-xs text-[#555]">
+                        {SERVICE_SPECS && SERVICE_SPECS[selectedServiceModal.id] ? (
+                          SERVICE_SPECS[selectedServiceModal.id].deliverables.map((item, i) => (
+                            <div key={i} className="flex items-start gap-2">
+                              <span className="w-1.5 h-1.5 rounded-full bg-accent-terracotta shrink-0 mt-1" />
+                              <span className="leading-snug">{item}</span>
+                            </div>
+                          ))
+                        ) : (
+                          <>
+                            <div className="flex items-start gap-2">
+                              <span className="w-1.5 h-1.5 rounded-full bg-accent-terracotta shrink-0 mt-1" />
+                              <span className="leading-snug">Custom 3D Architectural Blueprint</span>
+                            </div>
+                            <div className="flex items-start gap-2">
+                              <span className="w-1.5 h-1.5 rounded-full bg-accent-terracotta shrink-0 mt-1" />
+                              <span className="leading-snug">100% Termite Treated Timber</span>
+                            </div>
+                            <div className="flex items-start gap-2">
+                              <span className="w-1.5 h-1.5 rounded-full bg-accent-terracotta shrink-0 mt-1" />
+                              <span className="leading-snug">Weatherproof Precision Joinery</span>
+                            </div>
+                            <div className="flex items-start gap-2">
+                              <span className="w-1.5 h-1.5 rounded-full bg-accent-terracotta shrink-0 mt-1" />
+                              <span className="leading-snug">Turnkey On-Site Handover</span>
+                            </div>
+                          </>
+                        )}
+                      </div>
+                    </div>
                   </div>
-                  <div className="flex items-center gap-2">
-                    <span className="w-1.5 h-1.5 rounded-full bg-accent-terracotta" />
-                    <span>Weatherproof Precision Joinery</span>
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <span className="w-1.5 h-1.5 rounded-full bg-accent-terracotta" />
-                    <span>Turnkey On-Site Handover</span>
+
+                  {/* Actions */}
+                  <div className="flex flex-col sm:flex-row items-center gap-2.5 pt-1">
+                    <Link
+                      to="/contact"
+                      onClick={() => setSelectedServiceModal(null)}
+                      className="w-full sm:w-auto flex-1 py-3 px-5 rounded-full bg-[#141517] text-white hover:bg-black text-xs uppercase tracking-widest font-semibold text-center transition-all shadow-md hover:scale-[1.02] active:scale-[0.98]"
+                    >
+                      Enquire for {selectedServiceModal.title} &rarr;
+                    </Link>
+                    <Link
+                      to={`/services#${selectedServiceModal.id}`}
+                      onClick={() => setSelectedServiceModal(null)}
+                      className="w-full sm:w-auto py-3 px-5 rounded-full border border-[#e3e3de] hover:bg-black/5 text-[#141517] text-xs uppercase tracking-widest font-semibold text-center transition-all shrink-0"
+                    >
+                      Full Service Page
+                    </Link>
                   </div>
                 </div>
-              </div>
-
-              <div className="flex flex-col sm:flex-row items-center gap-3 pt-2">
-                <Link
-                  to="/contact"
-                  onClick={() => setSelectedServiceModal(null)}
-                  className="w-full sm:w-auto flex-1 py-3.5 px-6 rounded-full bg-[#141517] text-white hover:bg-black text-xs uppercase tracking-widest font-semibold text-center transition-all shadow-md"
-                >
-                  Enquire for {selectedServiceModal.title} &rarr;
-                </Link>
-                <Link
-                  to={`/services#${selectedServiceModal.id}`}
-                  onClick={() => setSelectedServiceModal(null)}
-                  className="w-full sm:w-auto py-3.5 px-6 rounded-full border border-[#e3e3de] hover:bg-black/5 text-[#141517] text-xs uppercase tracking-widest font-semibold text-center transition-all"
-                >
-                  Full Service Page
-                </Link>
               </div>
             </motion.div>
           </motion.div>
         )}
-
-
       </AnimatePresence>
 
       {/* =========================================================================

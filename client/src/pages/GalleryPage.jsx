@@ -20,14 +20,14 @@ const GalleryPage = () => {
   const [lightboxDragging, setLightboxDragging] = useState(false);
   const lightboxRef = useRef(null);
 
-  // Responsive hero dimensions: 88% of full screen (viewport height) for base height
+  // Responsive hero dimensions: calibrated to 95% of viewport height
   const getHeroDims = () => {
-    if (typeof window === 'undefined') return { base: 780, shrunk: 360 };
-    const vh = window.innerHeight;
-    const base = Math.round(vh * 0.88);
-    // Keep shrunk height compact and proportional
-    const shrunk = Math.max(300, Math.min(380, Math.round(base * 0.45)));
-    return { base, shrunk };
+    if (typeof window === 'undefined') return { base: 710, shrunk: 400 };
+    const w = window.innerWidth;
+    const h = window.innerHeight;
+    const baseH = Math.max(w < 640 ? 560 : 620, Math.round(h * 0.95));
+    const shrunkH = w < 640 ? 340 : w < 1024 ? 370 : 400;
+    return { base: baseH, shrunk: shrunkH };
   };
 
   const [heroDims, setHeroDims] = useState(getHeroDims);

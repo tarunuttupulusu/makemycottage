@@ -52,25 +52,25 @@ const groundRules = [
     number: '01',
     badge: 'Eco & Healthier',
     title: 'Healthier, eco-friendly living',
-    description: 'Wooden houses are 100% eco-friendly and significantly healthier to live in. Natural timber breathes, constantly purifying indoor air and maintaining balanced humidity without toxic synthetic materials.'
+    description: 'Wooden houses are eco-friendly, carbon-negative, and significantly healthier to live in. Natural timber breathes, constantly balancing indoor air quality and humidity without synthetic toxins.'
   },
   {
     number: '02',
-    badge: '15-Day Completion',
+    badge: 'Rapid Modular Assembly',
     title: 'Fast to build, low maintenance',
-    description: 'We construct your dream wooden home in just 15 days through precision off-site prefabrication. Swift, clean on-site assembly eliminates construction hassle and requires minimal lifelong maintenance.'
+    description: 'We construct your wooden cottage with precision off-site prefabrication. Swift, clean on-site assembly eliminates construction delays and ensures a low-maintenance, ready-to-live home.'
   },
   {
     number: '03',
-    badge: 'Natural Thermo-Protector',
+    badge: 'Natural Insulation',
     title: 'Warm in winter, cool in summer',
-    description: 'Wood is nature’s supreme thermo-protector material. Cellular thermal barriers keep your interiors naturally warm in chilly winters and refreshingly cool in hot summers, drastically lowering electricity costs.'
+    description: 'Wood is nature’s supreme thermal insulator. Cellular thermal barriers keep your interiors naturally warm in chilly winters and refreshingly cool in hot summers, drastically lowering electricity and cooling costs.'
   },
   {
     number: '04',
-    badge: 'Canadian Timber',
-    title: 'Durable for centuries',
-    description: 'Constructed with premium Canadian imported wood and master interlocking notched joinery. Highly resistant to moisture, pests, and weathering, properly notched and maintained houses stand for centuries.'
+    badge: 'Enduring Timber',
+    title: 'Engineered for durability',
+    description: 'Constructed with seasoned structural timber and master interlocking notched joinery. Treated for complete moisture, termite, and weather resistance, our timber structures are built to endure for generations.'
   }
 ];
 
@@ -331,13 +331,13 @@ const AboutPage = () => {
     return () => clearInterval(slideTimer);
   }, []);
 
-  // Responsive hero dimensions: matching target image ratio (~88.5% of viewport height)
+  // Responsive hero dimensions: calibrated to 95% of viewport height
   const getHeroDims = () => {
-    if (typeof window === 'undefined') return { base: 660, shrunk: 390 };
+    if (typeof window === 'undefined') return { base: 710, shrunk: 400 };
     const w = window.innerWidth;
     const h = window.innerHeight;
-    const baseH = Math.max(w < 640 ? 520 : 580, Math.round(h * 0.885));
-    const shrunkH = w < 640 ? 330 : w < 1024 ? 360 : 390;
+    const baseH = Math.max(w < 640 ? 560 : 620, Math.round(h * 0.95));
+    const shrunkH = w < 640 ? 340 : w < 1024 ? 370 : 400;
     return { base: baseH, shrunk: shrunkH };
   };
 
@@ -409,10 +409,10 @@ const AboutPage = () => {
     offset: ['start start', 'end end']
   });
 
-  const col1Height = useTransform(groundProgress, [0.05, 0.20], [254, 133]);
-  const col2Height = useTransform(groundProgress, [0.20, 0.35], [254, 133]);
-  const col3Height = useTransform(groundProgress, [0.35, 0.50], [254, 133]);
-  const col4Height = useTransform(groundProgress, [0.50, 0.65], [254, 133]);
+  const col1Height = useTransform(groundProgress, [0.05, 0.20], [175, 95]);
+  const col2Height = useTransform(groundProgress, [0.20, 0.35], [175, 95]);
+  const col3Height = useTransform(groundProgress, [0.35, 0.50], [175, 95]);
+  const col4Height = useTransform(groundProgress, [0.50, 0.65], [175, 95]);
   const colHeights = [col1Height, col2Height, col3Height, col4Height];
 
   // =========================================================================
@@ -499,14 +499,14 @@ const AboutPage = () => {
                   </svg>
                 </div>
 
-                {/* The Dark Pill Badge with Clean Sans-Serif Title Case (40% Increased Size with FoldText Animation) */}
+                {/* The Dark Pill Badge with Clean Sans-Serif Title Case (Proportionally refined) */}
                 <motion.div
                   initial={{ opacity: 0, x: -20, y: 15 }}
                   animate={{ opacity: 1, x: 0, y: 0 }}
                   transition={{ type: 'spring', bounce: 0.25, duration: 0.7, delay: 0.15 }}
-                  className="bg-[#28282c] text-white px-11 sm:px-16 py-5 sm:py-7 rounded-[28px] sm:rounded-[34px] flex items-center shadow-md"
+                  className="bg-[#28282c] text-white px-10 sm:px-14 py-4 sm:py-6 rounded-[26px] sm:rounded-[32px] flex items-center shadow-md"
                 >
-                  <h1 className="font-sans text-[40px] sm:text-[64px] md:text-[76px] font-normal tracking-tight !text-white leading-none">
+                  <h1 className="font-sans text-[38px] sm:text-[60px] md:text-[70px] font-normal tracking-tight !text-white leading-none">
                     <FoldText
                       text="About Us"
                       splitBy="char"
@@ -535,27 +535,27 @@ const AboutPage = () => {
       <div className="relative z-20 w-full bg-[#f5f2f2]">
         {/* Introductory Narrative Section */}
         <section className="pt-12 sm:pt-16 pb-12 sm:pb-16 px-6 md:px-12 lg:px-16 max-w-7xl mx-auto">
-          {/* Main Display Headline */}
+          {/* Main Display Headline (Reduced by ~4% for balanced proportion) */}
           <motion.h2
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-            className="text-4xl sm:text-6xl md:text-7xl lg:text-[5.25rem] font-medium tracking-[-0.035em] leading-[1.0] text-[#1B1915] mb-8 max-w-5xl"
+            className="text-3xl sm:text-5xl md:text-[4rem] lg:text-[5rem] font-medium tracking-[-0.03em] leading-[1.05] text-[#1B1915] mb-6 max-w-5xl"
           >
-            Luxurious wooden homes & resort chalets — built in just 15 days.
+            Custom wooden homes & resort chalets, built with precision craftsmanship.
           </motion.h2>
 
-          {/* Subtitle & Book a Call CTA */}
+          {/* Subtitle & CTA */}
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-10">
             <motion.p
               initial={{ opacity: 0, y: 25 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-              className="text-lg sm:text-xl text-[#504732] max-w-2xl font-normal leading-relaxed"
+              className="text-base sm:text-lg md:text-xl text-[#504732] max-w-2xl font-normal leading-relaxed"
             >
-              MakeMyCottage is the premier builder of luxurious wooden houses, resort chalets, and farm villas. Sourcing certified Canadian imported wood, we engineer eco-friendly, healthier living spaces that are naturally warm in winter, cool in summer, and built to stand for centuries.
+              At Make My Cottage, we design and construct bespoke timber structures tailored to your land and lifestyle. Combining precision off-site pre-engineering with master woodworking, we deliver eco-friendly, energy-efficient spaces with seamless turnkey execution.
             </motion.p>
 
             <motion.div
@@ -569,7 +569,7 @@ const AboutPage = () => {
                 to="/contact"
                 className="inline-flex items-center gap-3 bg-[#1B1915] hover:bg-black text-[#FAF7F0] px-7 py-3.5 rounded-full font-medium text-sm md:text-base transition-all duration-300 hover:scale-[1.03] shadow-md group"
               >
-                <span>Call us to build today</span>
+                <span>Discuss Your Project</span>
                 <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
               </Link>
             </motion.div>
@@ -585,15 +585,15 @@ const AboutPage = () => {
           >
             <div className="flex items-center gap-2.5 text-xs sm:text-sm font-medium text-[#1B1915]">
               <span className="w-2 h-2 rounded-full bg-[#DE5533]" />
-              <span>15-Day Rapid Build</span>
+              <span>Precision Prefabrication</span>
             </div>
             <div className="flex items-center gap-2.5 text-xs sm:text-sm font-medium text-[#1B1915]">
               <span className="w-2 h-2 rounded-full bg-[#DE5533]" />
-              <span>Canadian Imported Wood</span>
+              <span>Seasoned Structural Timber</span>
             </div>
             <div className="flex items-center gap-2.5 text-xs sm:text-sm font-medium text-[#1B1915]">
               <span className="w-2 h-2 rounded-full bg-[#DE5533]" />
-              <span>Natural Thermo-Protector</span>
+              <span>Natural Thermal Comfort</span>
             </div>
             <div className="flex items-center gap-2.5 text-xs sm:text-sm font-medium text-[#1B1915]">
               <span className="w-2 h-2 rounded-full bg-[#DE5533]" />
@@ -601,7 +601,7 @@ const AboutPage = () => {
             </div>
             <div className="flex items-center gap-2.5 text-xs sm:text-sm font-medium text-[#1B1915] col-span-2 sm:col-span-1">
               <span className="w-2 h-2 rounded-full bg-[#DE5533]" />
-              <span>Stands for Centuries</span>
+              <span>Turnkey Execution</span>
             </div>
           </motion.div>
         </section>
@@ -730,20 +730,20 @@ const AboutPage = () => {
       {/* ========================================================================= */}
       <section
         ref={groundRulesRef}
-        className="relative bg-[#FAF7F0] border-t border-[#EAE3D2] md:h-[360vh] py-20 md:py-0"
+        className="relative bg-[#FAF7F0] border-t border-[#EAE3D2] md:h-[360vh] py-16 md:py-0"
       >
-        <div className="md:sticky md:top-0 md:h-screen flex flex-col justify-center pt-8 md:pt-20 pb-8 md:pb-12 px-6 md:px-12 lg:px-16 max-w-7xl mx-auto w-full z-10">
+        <div className="md:sticky md:top-24 md:h-[calc(100vh-6rem)] flex flex-col justify-center pt-12 sm:pt-16 md:pt-20 lg:pt-24 pb-6 md:pb-10 px-6 md:px-12 lg:px-16 max-w-7xl mx-auto w-full z-10">
           {/* Section Tag */}
           <div className="flex items-center gap-2 mb-3">
             <span className="w-2.5 h-2.5 bg-[#DE5533] rounded-[2px]" />
             <span className="text-xs sm:text-sm font-medium tracking-wider text-[#6B6149] uppercase">
-              Why Wooden House?
+              Why A Wooden House?
             </span>
           </div>
 
           {/* Section Heading */}
-          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-[3.25rem] font-medium tracking-[-0.03em] leading-[1.08] text-[#1B1915] max-w-3xl mb-8 md:mb-12">
-            Why choose a wooden house? Built for health, rapid living, and eternity.
+          <h2 className="text-2xl sm:text-4xl md:text-5xl lg:text-[2.85rem] font-medium tracking-[-0.03em] leading-[1.12] text-[#1B1915] max-w-3xl mb-6 md:mb-10">
+            Why choose a wooden house? Built for health, natural comfort, and lasting durability.
           </h2>
 
           {/* 4 Animated Columns whose timeline lines shrink one by one along with scroll */}

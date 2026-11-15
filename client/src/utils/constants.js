@@ -78,6 +78,81 @@ export const SERVICES = [
   }
 ];
 
+export const SERVICE_SPECS = {
+  'wooden-homes': {
+    leadTime: '90 - 120 Days',
+    warranty: '10 Years Structural',
+    woodSpecies: 'Treated Teak, Pine & Canadian Cedar',
+    construction: 'Post & Beam / Interlocking Timber Frame',
+    deliverables: [
+      'Custom 3D Architectural Blueprint & Site Elevation',
+      '100% Pressure-Treated Vacuum Preserved Timber',
+      'Double-Glazed Weather-Sealed Glass Systems',
+      'Turnkey Plumbing, Electrical & Polished Timber Flooring'
+    ]
+  },
+  'farm-houses': {
+    leadTime: '120 - 150 Days',
+    warranty: '10 Years Structural',
+    woodSpecies: 'Sal Wood, High-Density Teak & Granite',
+    construction: 'Heritage Timber Framing + Natural Stone Base',
+    deliverables: [
+      'Expansive Verandah & High-Ceiling Truss Detailing',
+      'Site Topography & Landscape Integration Plan',
+      'Deep Shading Overhangs for Passive Cooling',
+      'Complete Interior Woodwork & Exterior Weather Sealing'
+    ]
+  },
+  'cottage-homes': {
+    leadTime: '60 - 75 Days',
+    warranty: '10 Years Structural',
+    woodSpecies: 'Imported Kiln-Dried Pine & Cedar',
+    construction: 'Log Profile & Precision Timber Frame',
+    deliverables: [
+      'Compact High-Thermal Efficiency Spatial Layout',
+      'Fireplace Chimney & Natural Stone Hearth Options',
+      'Heavy-Duty Roof Shingles with Waterproof Membranes',
+      'Pre-Fitted Ready-to-Live Bathrooms & Kitchenette'
+    ]
+  },
+  'prefabricated-homes': {
+    leadTime: '45 - 60 Days',
+    warranty: '10 Years Structural',
+    woodSpecies: 'Precision Glulam & Cross-Laminated Timber (CLT)',
+    construction: 'Off-Site CNC Precision Factory Assembly',
+    deliverables: [
+      'Zero On-Site Construction Mess or Waste',
+      'Millimeter-Accurate Off-Site Factory Engineering',
+      'Rapid 45-Day Erection & Foundation Bolting',
+      'Acoustic & Fire-Retardant Certified Wall Assemblies'
+    ]
+  },
+  'resort-cottages': {
+    leadTime: '75 - 90 Days',
+    warranty: '10 Years Structural',
+    woodSpecies: 'Commercial Grade Teak, Pine & Treated Bamboo',
+    construction: 'Heavy-Duty Luxury Hospitality Timber Units',
+    deliverables: [
+      'Multi-Unit Repeatable Cluster Layout Planning',
+      'High-Turnover Commercial Grade Hardware & Finishes',
+      'Panoramic Balcony Decks with Safety Balustrades',
+      'Turnkey Resort Villa Fitment Ready for Guest Check-in'
+    ]
+  },
+  'custom-structures': {
+    leadTime: '30 - 45 Days',
+    warranty: '5 Years Structural',
+    woodSpecies: 'Seasoned Hardwoods, Cedar & Teak Joinery',
+    construction: 'Artisanal Mortise & Tenon Custom Joinery',
+    deliverables: [
+      'Architectural Pergolas, Gazebos & Glass Pavilions',
+      'Lakeside Decks, Rooftop Lounges & Poolside Cabanas',
+      'UV-Resistant Polycarbonate / Timber Louver Roofing',
+      'Precision Hand-Carved Joinery and Hidden Metal Anchors'
+    ]
+  }
+};
+
 export const PROCESS_STEPS = [
   {
     num: '01',

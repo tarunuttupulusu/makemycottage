@@ -313,10 +313,10 @@ const ScrollTimeline = () => {
           return (
             <div
               key={item.num}
-              className="relative w-full flex flex-col md:flex-row items-start justify-between mb-12 md:-mt-8 lg:-mt-12 first:mt-0 last:mb-0"
+              className="relative w-full flex flex-col md:flex-row items-start justify-between mb-8 md:-mt-12 lg:-mt-16 first:mt-0 last:mb-0"
             >
               {/* Milestone Node on Spine - Wood Logs that morph into Cottage */}
-              <div className="absolute left-6 md:left-1/2 -translate-x-1/2 top-1.5 md:top-2 z-20 flex items-center justify-center pointer-events-none">
+              <div className="absolute left-6 md:left-1/2 -translate-x-1/2 top-1 md:top-1.5 z-20 flex items-center justify-center pointer-events-none">
                 <div
                   ref={(el) => (dotRefs.current[idx] = el)}
                   className="timeline-wood-node"
@@ -359,18 +359,18 @@ const ScrollTimeline = () => {
                   ref={(el) => (cardRefs.current[idx] = el)}
                   className="w-full md:w-[44%] lg:w-[42%] pl-14 md:pl-0 md:pr-4"
                 >
-                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#f4f3ef] border border-[#e3e3de] text-xs font-semibold text-[#1E2530] mb-3 shadow-xs">
+                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#f4f3ef] border border-[#e3e3de] text-xs font-semibold text-[#1E2530] mb-2 shadow-xs">
                     <span className="w-1.5 h-1.5 rounded-full bg-[#ff4b18]" />
                     <span className="tracking-wider uppercase">{item.stage}</span>
                   </div>
-                  <h3 className="font-sans text-2xl sm:text-3xl lg:text-[2rem] text-[#1E2530] font-normal leading-[1.2] mb-3 tracking-tight">
+                  <h3 className="font-sans text-xl sm:text-2xl lg:text-[1.85rem] text-[#1E2530] font-normal leading-[1.2] mb-2 tracking-tight">
                     {item.title}
                   </h3>
-                  <p className="text-sm sm:text-[15px] text-[#555] font-normal leading-relaxed mb-4">
+                  <p className="text-sm text-[#555] font-normal leading-relaxed mb-3">
                     {item.desc}
                   </p>
                   {item.specs && item.specs.length > 0 && (
-                    <div className="flex flex-wrap gap-2 mb-5">
+                    <div className="flex flex-wrap gap-1.5 mb-3.5">
                       {item.specs.map((spec, sIdx) => (
                         <span
                           key={sIdx}
@@ -382,7 +382,7 @@ const ScrollTimeline = () => {
                       ))}
                     </div>
                   )}
-                  <div className="timeline-image-wrap aspect-[4/3] w-full">
+                  <div className="timeline-image-wrap aspect-[16/10] w-full">
                     <img
                       src={item.image}
                       alt={item.alt}
@@ -401,18 +401,18 @@ const ScrollTimeline = () => {
                   ref={(el) => (cardRefs.current[idx] = el)}
                   className="w-full md:w-[44%] lg:w-[42%] pl-14 md:pl-0 md:pl-4"
                 >
-                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#f4f3ef] border border-[#e3e3de] text-xs font-semibold text-[#1E2530] mb-3 shadow-xs">
+                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#f4f3ef] border border-[#e3e3de] text-xs font-semibold text-[#1E2530] mb-2 shadow-xs">
                     <span className="w-1.5 h-1.5 rounded-full bg-[#ff4b18]" />
                     <span className="tracking-wider uppercase">{item.stage}</span>
                   </div>
-                  <h3 className="font-sans text-2xl sm:text-3xl lg:text-[2rem] text-[#1E2530] font-normal leading-[1.2] mb-3 tracking-tight">
+                  <h3 className="font-sans text-xl sm:text-2xl lg:text-[1.85rem] text-[#1E2530] font-normal leading-[1.2] mb-2 tracking-tight">
                     {item.title}
                   </h3>
-                  <p className="text-sm sm:text-[15px] text-[#555] font-normal leading-relaxed mb-4">
+                  <p className="text-sm text-[#555] font-normal leading-relaxed mb-3">
                     {item.desc}
                   </p>
                   {item.specs && item.specs.length > 0 && (
-                    <div className="flex flex-wrap gap-2 mb-5">
+                    <div className="flex flex-wrap gap-1.5 mb-3.5">
                       {item.specs.map((spec, sIdx) => (
                         <span
                           key={sIdx}
@@ -424,7 +424,7 @@ const ScrollTimeline = () => {
                       ))}
                     </div>
                   )}
-                  <div className="timeline-image-wrap aspect-[4/3] w-full">
+                  <div className="timeline-image-wrap aspect-[16/10] w-full">
                     <img
                       src={item.image}
                       alt={item.alt}
