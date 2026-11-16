@@ -98,6 +98,138 @@ const seedData = async () => {
         status: 'upcoming',
         featured: false,
         order: 6
+      },
+      {
+        name: 'A Frame Resort',
+        location: 'Karnataka, India',
+        type: 'Resort Cottage',
+        description: 'Signature architectural A-frame chalet resort engineered with steep asphalt shingle rooflines, high-volume vaulted ceilings, and panoramic geometric glass facades set against Karnataka’s rocky hillside terrain.',
+        shortDescription: 'Signature architectural A-frame chalet resort in Karnataka.',
+        specifications: { builtUpArea: '2400 sq ft', locationType: 'Hillside Resort', projectType: 'Resort Cottage', constructionType: 'Pre-Engineered Timber A-Frame', completion: '2024', materials: ['Canadian Pine', 'Asphalt Shingles', 'Architectural Glass', 'Stone Plinth'] },
+        status: 'completed',
+        featured: true,
+        order: 7
+      },
+      {
+        name: 'Amruthalli',
+        location: 'Amruthahalli, Bangalore, Karnataka',
+        type: 'Cottage',
+        description: 'Authentic solid Russian pine log cottage featuring precision tongue-and-groove interlocking joinery, vaulted rafter ceilings, and rapid dry-construction engineering in Amruthahalli, Karnataka.',
+        shortDescription: 'Solid pine timber log cottage in Amruthahalli, Bangalore.',
+        specifications: { builtUpArea: '1200 sq ft', locationType: 'Urban Residential Annex', projectType: 'Cottage', constructionType: 'Solid Pine Tongue-and-Groove Logs', completion: '2024', materials: ['Nordic Pine', 'Corrugated Metal Roof', 'Masonry Plinth'] },
+        status: 'completed',
+        featured: true,
+        order: 8
+      },
+      {
+        name: 'Commission Works',
+        location: 'Pergola Pavilion Estate, Karnataka',
+        type: 'Custom Structure',
+        description: 'Artisanal bespoke octagonal timber gazebo pavilion featuring intricate diamond latticework balustrades, a two-tier hipped shingle roof, and an ornamental ventilated cupola lantern.',
+        shortDescription: 'Bespoke octagonal pergola gazebo pavilion.',
+        specifications: { builtUpArea: '450 sq ft', locationType: 'Estate Garden', projectType: 'Custom Structure', constructionType: 'Octagonal Timber Framing & Granite Plinth', completion: '2024', materials: ['Seasoned Pine', 'Lattice Screens', 'Asphalt Shingles', 'Black Granite'] },
+        status: 'completed',
+        featured: true,
+        order: 9
+      },
+      {
+        name: 'Kanakamamidi',
+        location: 'Kanakamamidi, Moinabad / Chevella, Telangana',
+        type: 'Farm House',
+        description: 'Serene solid timber farmhouse cottage featuring a covered pergola-style verandah porch, gabled pine rooflines, and rapid turnkey pre-engineered woodcraft in Kanakamamidi.',
+        shortDescription: 'Solid pine timber farmhouse cottage with pergola verandah.',
+        specifications: { builtUpArea: '1500 sq ft', locationType: 'Farmland Estate', projectType: 'Farm House', constructionType: 'Solid Pine Timber Logs & Pergola Porch', completion: '2024', materials: ['Nordic Pine', 'Treated Timber Columns', 'Insulated Roof', 'Masonry Plinth'] },
+        status: 'completed',
+        featured: true,
+        order: 10
+      },
+      {
+        name: 'XProject',
+        location: 'Maredumilli, Andhra Pradesh',
+        type: 'Resort Cottage',
+        description: 'Eco-conscious luxury forest resort chalets engineered with solid timber log walls, warm ambient porch illumination, and multi-tiered gabled rooflines set deep within Maredumilli’s lush rainforest canopy.',
+        shortDescription: 'Luxury forest eco-resort chalets in Maredumilli.',
+        specifications: { builtUpArea: '1800 sq ft', locationType: 'Rainforest Hill Station', projectType: 'Resort Cottage', constructionType: 'Solid Timber Log Chalets & Raised Plinth', completion: '2024', materials: ['Russian Pine', 'Timber Rafters', 'Multi-Tier Roof', 'Stone Plinth'] },
+        status: 'completed',
+        featured: true,
+        order: 11
+      },
+      {
+        name: 'Nelmangala Ashram',
+        location: 'Nelamangala Town, Karnataka',
+        type: 'Cottage',
+        description: 'Spiritual retreat sanctuary and eco-cottage campus featuring authentic solid pine timber log architecture, an ornamental prayer hall portico, and tranquil landscaped garden walks in Nelamangala, Karnataka.',
+        shortDescription: 'Spiritual retreat sanctuary and eco-cottages in Nelamangala.',
+        specifications: { builtUpArea: '3500 sq ft', locationType: 'Spiritual Retreat Campus', projectType: 'Cottage', constructionType: 'Solid Pine Timber Logs & Granite Plinth', completion: '2024', materials: ['Russian Pine', 'Entrance Portico', 'Granite Plinth', 'Insulated Roof'] },
+        status: 'completed',
+        featured: true,
+        order: 12
+      },
+      {
+        name: 'Nursery Stall',
+        location: 'Rajahmundry, Andhra Pradesh',
+        type: 'Custom Structure',
+        description: 'Artisanal commercial timber retail kiosk engineered with solid pine wall planks, integrated botanical display tiers, and warm accent lighting at Rajahmundry Airport, Andhra Pradesh.',
+        shortDescription: 'Commercial retail wooden kiosk at Rajahmundry Airport.',
+        specifications: { builtUpArea: '320 sq ft', locationType: 'Airport Terminal Concourse', projectType: 'Custom Structure', constructionType: 'Modular Solid Pine Timber Kiosk', completion: '2024', materials: ['Nordic Pine', 'Fire-Retardant Wood', 'Glass Shelving', 'LED Lighting'] },
+        status: 'completed',
+        featured: true,
+        order: 13
+      },
+      {
+        name: 'Octagonal House',
+        location: 'Madanapalle, Andhra Pradesh',
+        type: 'Wooden Home',
+        description: 'Signature two-story octagonal pine timber villa featuring an authentic radial sunburst roof, central structural king-post column, and cantilevered viewing balcony in Madanapalle.',
+        shortDescription: 'Signature 2-story octagonal pine timber residence in Madanapalle.',
+        specifications: { builtUpArea: '1,450 sq ft', locationType: 'Hillside Estate', projectType: 'Wooden Home', constructionType: 'Solid Pine Log System with Radial King-Post Roof', completion: '2024', materials: ['Seasoned Nordic Pine', 'Composite Asphalt Shingles', 'Architectural Glass', 'Marine Balcony Decking'] },
+        status: 'completed',
+        featured: true,
+        order: 14
+      },
+      {
+        name: 'Ravi Ceramics',
+        location: 'Karnataka, India',
+        type: 'Custom Structure',
+        description: 'Bespoke rooftop timber gazebo pavilion and architectural wooden showcase crafted with seasoned Nordic pine, lattice trellis pillars, radial LED ceiling illumination, and built-in planters for Ravi Ceramics in Karnataka.',
+        shortDescription: 'Commercial rooftop timber gazebo pavilion and architectural wooden showcase in Karnataka.',
+        specifications: { builtUpArea: '450 sq ft', locationType: 'Commercial Rooftop Terrace', projectType: 'Custom Structure', constructionType: 'Modular Pine Timber Gazebo with Trellis Screens', completion: '2024', materials: ['Nordic Pine', 'Asphalt Shingles', 'LED Profile Strips', 'Protective Stains'] },
+        status: 'completed',
+        featured: true,
+        order: 15
+      },
+      {
+        name: 'Terrace Wooden Cafe',
+        location: 'Bangalore, Karnataka',
+        type: 'Custom Structure',
+        description: 'Artisanal rooftop wooden cafe and al-fresco timber lounge featuring Nordic pine canopy rafters, continuous perimeter banquette seating, vertical privacy louvers, and warm ambient evening illumination in Bangalore.',
+        shortDescription: 'Commercial rooftop wooden cafe & al-fresco timber lounge in Bangalore.',
+        specifications: { builtUpArea: '680 sq ft', locationType: 'Commercial Rooftop Lounge', projectType: 'Custom Structure', constructionType: 'Pre-Engineered Pine Timber Pavilion & Perimeter Bench System', completion: '2024', materials: ['Nordic Pine', 'Patterned Ceramic Tiles', 'LED Downlights', 'Outdoor Stains'] },
+        status: 'completed',
+        featured: true,
+        order: 16
+      },
+      {
+        name: 'Velugu School',
+        location: 'Madanapalle, Andhra Pradesh',
+        type: 'Custom Structure',
+        description: 'Purpose-built solid pine timber special education facility featuring barrier-free wheelchair ramps, acoustic timber classrooms, louvered ventilation windows, and a covered verandah in Madanapalle.',
+        shortDescription: 'Institutional wooden school campus for Divyangjan in Madanapalle.',
+        specifications: { builtUpArea: '2,200 sq ft', locationType: 'Institutional School Campus', projectType: 'Custom Structure', constructionType: 'Pre-Engineered Solid Log System & Barrier-Free Verandah', completion: '2024', materials: ['Nordic Pine', 'Corrugated Roofing', 'Timber Louvers', 'Eco-Friendly Stains'] },
+        status: 'completed',
+        featured: true,
+        order: 17
+      },
+      {
+        name: 'X Cottage',
+        location: 'Nandi Hills, Karnataka',
+        type: 'Cottage',
+        description: 'Elevated two-story hillside stilt cottage featuring solid Scandinavian pine log construction, cantilevered viewing deck, external timber staircase, and panoramic foothills vista of Nandi Hills.',
+        shortDescription: 'Elevated 2-story stilt wooden cottage & holiday villa at Nandi Hills.',
+        specifications: { builtUpArea: '1,250 sq ft', locationType: 'Hillside Stilt Estate', projectType: 'Cottage', constructionType: 'Steel Stilt Plinth & Solid Pine Log System', completion: '2024', materials: ['Nordic Pine', 'Steel Stilt Base', 'Composite Corrugated Roof', 'Walnut Stains'] },
+        status: 'completed',
+        featured: true,
+        order: 18
       }
     ]);
 
