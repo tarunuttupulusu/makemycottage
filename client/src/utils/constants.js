@@ -514,5 +514,494 @@ export const PROJECTS_DATA = [
       '/images/projects/ravipati-kalyana-mandapam/image-5.jpg',
       '/images/projects/ravipati-kalyana-mandapam/image-6.jpg'
     ]
+  },
+  {
+    id: 'a-frame-resort',
+    slug: 'a-frame-resort',
+    num: '09',
+    name: 'A Frame Resort',
+    location: 'Karnataka, India',
+    category: 'Resort Cottage',
+    shortDescription: 'Signature architectural A-frame chalet resort engineered with steep asphalt shingle rooflines, high-volume vaulted ceilings, and panoramic geometric glass facades set against Karnataka’s rocky hillside terrain.',
+    description: 'Nestled amidst the picturesque boulder-strewn hills and tranquil natural landscape of Karnataka, A Frame Resort is a landmark hospitality chalet project engineered and handcrafted by Make My Cottage. Showcasing our iconic steep-angled triangular A-frame architectural form, the resort features high-volume vaulted timber rafter ceilings, floor-to-ceiling multi-pane architectural glass facades, premium multi-tab asphalt shingle roofing, and reinforced stone plinth foundations. Thoughtfully oriented to frame sweeping panoramic views of the surrounding rocky hills, the structure harmoniously unites Scandinavian-inspired woodcraft with durable, climate-resilient engineering tailored for Karnataka’s regional microclimate.',
+    specs: {
+      client: 'A Frame Resort Hospitality',
+      builtUpArea: '2,400 sq.ft',
+      location: 'Karnataka, India',
+      projectType: 'Luxury A-Frame Resort Chalet & Suites',
+      constructionType: 'Pre-Engineered Timber A-Frame & Natural Stone Plinth',
+      duration: '60 Days',
+      completion: '2024',
+      materials: 'Seasoned Canadian Pine, High-Performance Architectural Glazing, Weatherproof Asphalt Shingles, Treated Structural Timber, Stone Plinth Masonry'
+    },
+    challenge: 'Constructing a steep-pitched, high-profile A-frame structure capable of withstanding hill-slope wind shear and intense regional sun exposure while achieving expansive floor-to-ceiling panoramic glazing without compromising thermal comfort or structural stability.',
+    solution: 'Engineered a precision pre-fabricated triangular truss system anchored to a deep reinforced stone and block foundation. Installed double-glazed, UV-reflective tempered glass grid panels and layered the roof with high-grade waterproof membrane underlayment beneath architectural slate-grey asphalt shingles, delivering outstanding structural rigidity and climate comfort in a 60-day turnkey build.',
+    features: [
+      'Iconic High-Pitch A-Frame Chalet Silhouette',
+      'Panoramic Floor-to-Ceiling Triangular Glass Facade',
+      'Kiln-Seasoned Pine Timber Rafters & Vaulted Ceilings',
+      'Multi-Layer Weather-Resistant Asphalt Shingle Roof',
+      'Reinforced Hillside Stone Plinth Foundation',
+      'Turnkey Delivery Completed in 60 Days'
+    ],
+    heroImage: '/images/projects/a-frame-resort/hero.jpg',
+    mapUrl: 'https://maps.google.com/?q=13.3702,77.6835',
+    mapQuery: '13.3702,77.6835',
+    images: [
+      '/images/projects/a-frame-resort/image-1.jpg',
+      '/images/projects/a-frame-resort/image-2.jpg',
+      '/images/projects/a-frame-resort/image-3.jpg',
+      '/images/projects/a-frame-resort/image-4.jpg',
+      '/images/projects/a-frame-resort/image-5.jpg'
+    ]
+  },
+  {
+    id: 'amruthalli',
+    slug: 'amruthalli',
+    num: '10',
+    name: 'Amruthalli',
+    location: 'Amruthahalli, Bangalore, Karnataka',
+    category: 'Cottage',
+    shortDescription: 'Authentic solid Russian pine log cottage featuring precision tongue-and-groove interlocking joinery, vaulted rafter ceilings, and rapid dry-construction engineering in Amruthahalli, Karnataka.',
+    description: 'Situated in the vibrant neighborhood of Amruthahalli in North Bangalore, Karnataka, this bespoke solid pine timber cottage exemplifies Make My Cottage’s rapid turnkey dry-construction engineering. Built on a reinforced concrete block plinth foundation, the cottage features kiln-seasoned, vacuum-pressure treated Nordic pine timber logs with interlocking tongue-and-groove joinery, high-pitched gabled roof rafters, weather-resistant insulated roofing, and energy-efficient window apertures. Designed for comfortable urban living or private garden guest retreat use, the structure delivers natural thermal insulation and acoustic serenity while eliminating the mess and prolonged timelines of conventional concrete builds.',
+    specs: {
+      client: 'Private Residence',
+      builtUpArea: '1,200 sq.ft',
+      location: 'Amruthahalli, North Bangalore, Karnataka 560092',
+      projectType: 'Residential Wooden Cottage & Guest Annex',
+      constructionType: 'Solid Tongue-and-Groove Interlocking Pine Logs & Masonry Plinth',
+      duration: '45 Days',
+      completion: '2024',
+      materials: 'Kiln-Dried Nordic Pine, Tongue-and-Groove Log Planks, Corrugated Weatherproof Metal Roofing, Reinforced Foundation Blocks, Thermal Window Frames'
+    },
+    challenge: 'Executing an authentic solid timber log home within a dense Bangalore residential enclave with tight site access, strict neighborhood noise constraints, and the need for zero dust pollution during installation.',
+    solution: 'Utilized 100% pre-machined, precision factory-cut interlocking pine timber components that were transported to the site and assembled seamlessly using dry-construction techniques. The roof framing and weatherproof sheeting were installed concurrently under temporary site illumination to minimize daytime disruption, achieving total structural handover in just 45 days.',
+    features: [
+      'Solid Interlocking Tongue-and-Groove Pine Log Walls',
+      'High-Pitched Gabled Rafter Roof Framework',
+      'All-Weather Insulated Corrugated Roof System',
+      'Reinforced Anti-Damp Masonry Plinth Base',
+      'Pre-Machined Zero-Waste Dry Construction',
+      'Turnkey Handover Completed in 45 Days'
+    ],
+    heroImage: '/images/projects/amruthalli/hero.jpg',
+    mapUrl: 'https://maps.google.com/?q=13.0645,77.5976',
+    mapQuery: '13.0645,77.5976',
+    images: [
+      '/images/projects/amruthalli/image-1.jpg',
+      '/images/projects/amruthalli/image-2.jpg',
+      '/images/projects/amruthalli/image-3.jpg',
+      '/images/projects/amruthalli/image-4.jpg',
+      '/images/projects/amruthalli/image-5.jpg'
+    ]
+  },
+  {
+    id: 'commission-works',
+    slug: 'commission-works',
+    num: '11',
+    name: 'Commission Works',
+    location: 'Pergola Pavilion Estate, Karnataka',
+    category: 'Custom Structures',
+    shortDescription: 'Artisanal bespoke octagonal timber gazebo pavilion featuring intricate diamond latticework balustrades, a two-tier hipped shingle roof, and an ornamental ventilated cupola lantern.',
+    description: 'Commissioned as a luxury architectural garden centerpiece for an exclusive private villa estate, this handcrafted octagonal wooden gazebo and pergola pavilion showcases Make My Cottage’s bespoke timber craftsmanship. Engineered with structural pine columns anchored onto a raised, polished black granite plinth, the pavilion features detailed double-crisscross diamond lattice balustrades, an upper geometric lattice frieze, a precision two-tier conical hipped roof finished in weatherproof architectural asphalt shingles, and an ornamental top cupola with ventilated lattice screens. Providing shaded luxury for outdoor entertaining, morning tea, and tranquil evening relaxation, this bespoke commissioned structure demonstrates how architectural woodwork seamlessly enhances upscale estate landscape architecture.',
+    specs: {
+      client: 'Private Estate Commission',
+      builtUpArea: '450 sq.ft',
+      location: 'Pergola Pavilion Estate, Karnataka',
+      projectType: 'Custom Pergola & Gazebo Pavilion',
+      constructionType: 'Handcrafted Octagonal Timber Framing & Polished Granite Plinth',
+      duration: '25 Days',
+      completion: '2024',
+      materials: 'Seasoned Pine Timber, Hand-Turned Lattice Screens, Polished Black Granite Plinth, Multi-Tone Asphalt Shingles, Marine-Grade Weatherproof Varnish'
+    },
+    challenge: 'Crafting an intricate, symmetrical 8-sided geometric timber pavilion with dual-tiered conical roof pitches and custom diagonal lattice panels that require millimeter-accurate compound joinery while ensuring total all-weather durability against monsoon winds and tropical sun.',
+    solution: 'Pre-fabricated the octagonal cupola lantern, timber rafters, and decorative lattice panels in our controlled timber joinery facility using seasoned vacuum-treated pine. Erected the frame atop a precision-beveled granite plinth, applying multi-layered marine-grade UV-protective sealants and heavy-duty roofing underlayment for enduring outdoor longevity, completed within a prompt 25-day turnaround.',
+    features: [
+      'Bespoke 8-Sided Octagonal Architectural Silhouette',
+      'Intricate Handcrafted Diamond Lattice Balustrades',
+      'Ornamental Ventilated Top Cupola Lantern',
+      'Dual-Tier Conical Roof with Asphalt Shingles',
+      'Heavy-Duty Polished Black Granite Plinth Base',
+      'Turnkey Workshop Crafting & Rapid 25-Day Handover'
+    ],
+    heroImage: '/images/projects/commission-works/hero.jpg',
+    mapUrl: 'https://maps.google.com/?q=13.0645,77.5976',
+    mapQuery: '13.0645,77.5976',
+    images: [
+      '/images/projects/commission-works/image-1.jpg',
+      '/images/projects/commission-works/image-2.jpg',
+      '/images/projects/commission-works/image-3.jpg',
+      '/images/projects/commission-works/image-4.jpg',
+      '/images/projects/commission-works/image-5.jpg'
+    ]
+  },
+  {
+    id: 'kanakamamidi',
+    slug: 'kanakamamidi',
+    num: '12',
+    name: 'Kanakamamidi',
+    location: 'Kanakamamidi, Moinabad / Chevella, Telangana',
+    category: 'Farmhouse Cottage',
+    shortDescription: 'Serene solid timber farmhouse cottage featuring a covered pergola-style verandah porch, gabled pine rooflines, and rapid turnkey pre-engineered woodcraft in Kanakamamidi.',
+    description: 'Located in the scenic countryside of Kanakamamidi near Moinabad and Chevella, this handcrafted wooden farmhouse retreat reflects Make My Cottage’s signature rural leisure engineering. Featuring solid Nordic pine log wall construction, an integrated covered pergola-style verandah porch with timber balustrades, an expansive gabled timber roof structure, and natural cross-ventilation window openings, this cottage was conceived as a restful weekend sanctuary for farmland living. Engineered on an elevated damp-proof foundation plinth, the residence delivers superior thermal insulation during hot Deccan summers and a cozy, warmly illuminated retreat at twilight.',
+    specs: {
+      client: 'Private Farmland Estate',
+      builtUpArea: '1,500 sq.ft',
+      location: 'Kanakamamidi Village, Moinabad Mandalam, Telangana 501504',
+      projectType: 'Countryside Wooden Farmhouse & Weekend Cottage',
+      constructionType: 'Solid Tongue-and-Groove Timber Log Walls & Pergola Porch',
+      duration: '50 Days',
+      completion: '2024',
+      materials: 'Seasoned Nordic Pine Logs, Treated Timber Columns, Tongue-and-Groove Decking, Insulated Roofing, Moisture-Sealed Masonry Base'
+    },
+    challenge: 'Constructing a durable, climate-resilient wooden farmhouse on an expansive rural plot with open agricultural exposure, fluctuating seasonal temperatures, and a client mandate for a comfortable covered pergola verandah that connects indoor living to the surrounding gardens.',
+    solution: 'Engineered precision interlocking tongue-and-groove solid pine log walls that eliminate wet-mortar construction delays, paired with an extended eaves and timber post verandah that shields the facade from direct overhead sunlight and driving rain. Finished with weather-resistant natural stains and warm ambient porch illumination, the turnkey structure was handed over within 50 days.',
+    features: [
+      'Solid Tongue-and-Groove Kiln-Dried Pine Log Construction',
+      'Integrated Covered Pergola-Style Verandah Porch',
+      'Gabled High-Pitch Timber Rafter Roof Framework',
+      'Atmospheric Warm Twilight & Porch Illumination',
+      'Elevated Anti-Damp & Termite-Treated Base Plinth',
+      'Rapid Handover Completed in 50 Days'
+    ],
+    heroImage: '/images/projects/kanakamamidi/hero.jpg',
+    mapUrl: 'https://maps.google.com/?q=17.2796,78.2341',
+    mapQuery: '17.2796,78.2341',
+    images: [
+      '/images/projects/kanakamamidi/image-1.jpg',
+      '/images/projects/kanakamamidi/image-2.jpg',
+      '/images/projects/kanakamamidi/image-3.jpg',
+      '/images/projects/kanakamamidi/image-4.jpg',
+      '/images/projects/kanakamamidi/image-5.jpg',
+      '/images/projects/kanakamamidi/image-6.jpg'
+    ]
+  },
+  {
+    id: 'xproject',
+    slug: 'xproject',
+    num: '13',
+    name: 'XProject',
+    location: 'Maredumilli, Andhra Pradesh',
+    category: 'Resort Cottage',
+    shortDescription: 'Eco-conscious luxury forest resort chalets engineered with solid timber log walls, warm ambient porch illumination, and multi-tiered gabled rooflines set deep within Maredumilli’s lush rainforest canopy.',
+    description: 'Concealed within the virgin rainforests and tranquil misty hill ranges of Maredumilli in Andhra Pradesh, XProject is a flagship eco-hospitality wooden chalet development crafted by Make My Cottage. Conceived to harmonize with the delicate tropical jungle ecology, each chalet features authentic vacuum-pressure treated pine timber log walls, heavy-timber gabled roof rafters, a welcoming gabled entrance porch accented with warm hanging Edison lamps, and an extended forest-view verandah. Elevated upon damp-proof stone plinths to protect the living areas from heavy monsoon runoff and forest moisture, the chalets provide an immersive luxury nature escapism experience while championing sustainable, low-impact wood architecture.',
+    specs: {
+      client: 'Eco-Resort Hospitality',
+      builtUpArea: '1,800 sq.ft',
+      location: 'Maredumilli Rainforest Belt, Alluri Sitharama Raju District, Andhra Pradesh 533295',
+      projectType: 'Forest Eco-Resort Chalets & Wilderness Suites',
+      constructionType: 'Pre-Engineered Solid Timber Log Chalets & Elevated Plinth',
+      duration: '65 Days',
+      completion: '2024',
+      materials: 'Seasoned Russian Pine Logs, Structural Timber Rafters, Multi-Tier Insulated Weatherproof Roofing, Moisture-Sealed Masonry Plinth, Low-VOC Natural Protective Finishes'
+    },
+    challenge: 'Constructing luxury resort chalets within a remote, dense rainforest ecosystem characterized by high humidity, severe seasonal monsoon rainfall, strict ecological preservation limits, and difficult vehicle access on unpaved jungle slopes.',
+    solution: 'Implemented a modular pre-engineered dry timber construction methodology where all timber logs, trusses, and joinery were precision pre-cut offsite and assembled by hand without heavy machinery. Engineered high-clearance masonry plinths, extended protective eaves overhangs, and dual-layer vapor-permeable roof insulation, successfully delivering turnkey chalets with zero native tree felling within 65 days.',
+    features: [
+      'Authentic Solid Tongue-and-Groove Pine Log Walls',
+      'Charming Gabled Entrance Porch with Warm Edison Lamps',
+      'Extended Verandah Framing Virgin Rainforest Canopy Views',
+      'High-Performance Weatherproof Multi-Tiered Roof System',
+      'Eco-Sensitive Zero-Machine Footprint Construction',
+      'Rapid Handover Completed in 65 Days'
+    ],
+    heroImage: '/images/projects/xproject/hero.jpg',
+    mapUrl: 'https://maps.google.com/?q=17.5969,81.7107',
+    mapQuery: '17.5969,81.7107',
+    images: [
+      '/images/projects/xproject/image-1.jpg',
+      '/images/projects/xproject/image-2.jpg',
+      '/images/projects/xproject/image-3.jpg',
+      '/images/projects/xproject/image-4.jpg',
+      '/images/projects/xproject/image-5.jpg',
+      '/images/projects/xproject/image-6.jpg',
+      '/images/projects/xproject/image-7.jpg'
+    ]
+  },
+  {
+    id: 'nelmangala-ashram',
+    slug: 'nelmangala-ashram',
+    num: '14',
+    name: 'Nelmangala Ashram',
+    location: 'Nelamangala Town, Karnataka',
+    category: 'Cottage',
+    shortDescription: 'Spiritual retreat sanctuary and eco-cottage campus featuring authentic solid pine timber log architecture, an ornamental prayer hall portico, and tranquil landscaped garden walks in Nelamangala, Karnataka.',
+    description: 'Set within the serene, contemplative green environs of Nelamangala Town near Bangalore, Nelmangala Ashram is a dedicated spiritual retreat and eco-cottage campus engineered and handcrafted by Make My Cottage. Combining traditional sacred architectural elements with modern Scandinavian solid timber engineering, the project centers around an ornamental prayer and meditation sanctuary adorned with a gabled timber entrance portico and the auspicious "Om" emblem. Flanked by symmetrical residential timber cottages, the estate features interlocking kiln-dried pine log walls, deep-green all-weather insulated roofing, private covered sit-out verandahs, polished black granite foundation plinths with traditional cultural motifs, and manicured lawns designed for mindful meditation, yoga, and quiet contemplation.',
+    specs: {
+      client: 'Spiritual Ashram & Meditation Trust',
+      builtUpArea: '3,500 sq.ft',
+      location: 'Nelamangala Town, Bangalore Rural, Karnataka 562123',
+      projectType: 'Spiritual Retreat Sanctuary & Residential Cottages',
+      constructionType: 'Solid Tongue-and-Groove Pine Log Architecture & Granite Plinth',
+      duration: '70 Days',
+      completion: '2024',
+      materials: 'Kiln-Dried Russian Pine Logs, Timber Entrance Portico, Polished Granite Plinth, Insulated Green Corrugated Roofing, Weather-Resistant Natural Stains'
+    },
+    challenge: 'Designing and erecting a harmonious multi-unit spiritual ashram campus combining a central high-ceiling prayer sanctuary with private residential guest cottages that ensure natural acoustic serenity, thermal comfort, and rapid low-impact dry construction within an active spiritual grounds setting.',
+    solution: 'Engineered precision pre-machined interlocking solid pine timber logs that provide exceptional natural sound dampening and thermal regulation. Built upon damp-proof, polished granite plinths detailed with traditional terracotta accents, the entire timber campus—including porticos, pathways, and cottage wings—was delivered smoothly on a 70-day turnkey schedule.',
+    features: [
+      'Grand Prayer & Meditation Sanctuary Portico with Om Motif',
+      'Solid Tongue-and-Groove Nordic Pine Log Construction',
+      'Covered Cottage Sit-Out Verandahs & Garden Paved Paths',
+      'Polished Black Granite Foundation with Traditional Accents',
+      'All-Weather Insulated Forest-Green Metal Roofing',
+      'Turnkey Campus Handover Completed in 70 Days'
+    ],
+    heroImage: '/images/projects/nelmangala-ashram/hero.jpg',
+    mapUrl: 'https://maps.google.com/?q=13.0995,77.3826',
+    mapQuery: '13.0995,77.3826',
+    images: [
+      '/images/projects/nelmangala-ashram/image-1.jpg',
+      '/images/projects/nelmangala-ashram/image-2.jpg',
+      '/images/projects/nelmangala-ashram/image-3.jpg',
+      '/images/projects/nelmangala-ashram/image-4.jpg',
+      '/images/projects/nelmangala-ashram/image-5.jpg',
+      '/images/projects/nelmangala-ashram/image-6.jpg'
+    ]
+  },
+  {
+    id: 'nursery-stall',
+    slug: 'nursery-stall',
+    num: '15',
+    name: 'Nursery Stall',
+    location: 'Rajahmundry, Andhra Pradesh',
+    category: 'Custom Structures',
+    shortDescription: 'Artisanal commercial timber retail kiosk engineered with solid pine wall planks, integrated botanical display tiers, and warm accent lighting at Rajahmundry Airport, Andhra Pradesh.',
+    description: 'Engineered as an exclusive commercial retail showcase at Rajahmundry Airport (Madhurapudi) for Sri Satyadeva Nursery, this bespoke wooden kiosk structure illustrates Make My Cottage’s capability in precision architectural retail design. Fabricated from seasoned, vacuum-treated Scandinavian pine timber, the stall integrates interlocking horizontal wall planks, custom tiered shelving for exotic bonsai and indoor flora, slatted ventilation louvers, and warm ambient illumination beneath the modern airport terminal concourse. Designed to meet stringent airport commercial aesthetics and fire-safety standards, the structure offers travelers an organic botanical experience while providing rapid modular dry assembly with zero airport operations disruption.',
+    specs: {
+      client: 'Sri Satyadeva Nursery / AAI Rajahmundry Airport',
+      builtUpArea: '320 sq.ft',
+      location: 'Rajahmundry Airport (RJA), Madhurapudi, Andhra Pradesh 533102',
+      projectType: 'Commercial Retail Wooden Kiosk & Botanical Stall',
+      constructionType: 'Modular Pre-Engineered Solid Pine Timber & Integrated Display Racks',
+      duration: '18 Days',
+      completion: '2024',
+      materials: 'Seasoned Nordic Pine, Fire-Retardant Treated Wood, Architectural Glass Shelving, LED Accent Lighting, Heavy-Duty Modular Fasteners'
+    },
+    challenge: 'Fabricating and installing a fully functional commercial retail wooden kiosk within an active high-security airport terminal concourse requiring zero wet construction, adherence to strict aviation security/fire standards, and execution within limited overnight installation windows.',
+    solution: 'Precision pre-fabricated all structural timber panels, tiered display shelving, and electrical conduits offsite at our workshop. Transported modular sections to the airport concourse and erected the complete wooden stall during off-peak hours in a rapid 18-day turnaround, achieving a warm organic presence against the terminal’s glass and steel facade.',
+    features: [
+      'Modular Pre-Engineered Solid Pine Timber Construction',
+      'Integrated Multi-Tier Botanical Display Shelving',
+      'Warm Accentuated Concourse & Canopy Illumination',
+      'Airport-Compliant Fire & Safety Treated Woodwork',
+      'Slatted Louvered Timber Ventilation Paneling',
+      'Rapid Offsite Pre-Fab & Overnight Terminal Handover in 18 Days'
+    ],
+    heroImage: '/images/projects/nursery-stall/hero.jpg',
+    mapUrl: 'https://maps.google.com/?q=17.1106,81.8184',
+    mapQuery: '17.1106,81.8184',
+    images: [
+      '/images/projects/nursery-stall/image-1.jpg',
+      '/images/projects/nursery-stall/image-2.jpg',
+      '/images/projects/nursery-stall/image-3.jpg',
+      '/images/projects/nursery-stall/image-4.jpg'
+    ]
+  },
+  {
+    id: 'octagonal-house',
+    slug: 'octagonal-house',
+    num: '16',
+    name: 'Octagonal House',
+    location: 'Madanapalle, Andhra Pradesh',
+    category: 'Wooden Home',
+    shortDescription: 'Signature two-story octagonal pine timber villa featuring an authentic radial sunburst roof, central structural king-post column, and cantilevered viewing balcony in Madanapalle.',
+    description: 'Conceived as an architectural centerpiece amidst the dramatic rocky boulder landscape of Madanapalle (near Horsley Hills), Andhra Pradesh, the Octagonal House is a masterclass in geometric timber engineering by Make My Cottage. Constructed using precision-milled, kiln-seasoned Nordic pine interlocking log walls, the residence features an innovative 8-sided polygonal layout that maximizes internal volume and captures 360-degree panoramic hillside views. The focal point of the home is its soaring double-height radial roof structure, where 24 solid pine rafters emanate like sunbeams from a monumental central king-post column, clad overhead in durable architectural composite shingles. Inside, a cantilevered mezzanine loft floats above the ground-level living space, complemented by handcrafted balustrades, arched pine portals, and an expansive elevated outdoor deck perfect for enjoying the cool hill station breeze.',
+    specs: {
+      client: 'Private Hillside Estate',
+      builtUpArea: '1,450 sq.ft',
+      location: 'Madanapalle, Annamayya District, Andhra Pradesh 517325',
+      projectType: '2-Story Octagonal Timber Villa & Mountain Home',
+      constructionType: 'Precision Interlocking Pine Log System with Radial King-Post Roof',
+      duration: '50 Days',
+      completion: '2024',
+      materials: 'Seasoned Nordic Pine Logs, Radial Pine Rafters, Composite Asphalt Shingles, Marine-Grade Balcony Decking, Architectural Glass, Natural Protective Timber Finishes'
+    },
+    challenge: 'Engineering an eight-sided polygonal timber structure with 135-degree interlocking log wall corners, a conical self-supporting radial roof framework, and an elevated cantilevered outdoor viewing deck securely anchored on rocky terrain with zero internal load-bearing partitions.',
+    solution: 'Designed and pre-machined all polygonal pine wall components and radial roof rafters with CNC precision offsite. Erected a solid central structural timber king-post that carries 24 radial rafters transferring loads evenly around the octagonal perimeter, capped with weather-tight asphalt shingles, and incorporated an open mezzanine loft overlooking the double-height great room.',
+    features: [
+      'Authentic 8-Sided Octagonal Geometry & Open Living Plan',
+      'Radial Sunburst Timber Roof with Central Structural King-Post Column',
+      'Seasoned Nordic Pine Interlocking Tongue-and-Groove Log Walls',
+      'Cantilevered First-Floor Viewing Balcony with Handcrafted Pine Balustrade',
+      'Spacious Double-Height Great Room with Floating Mezzanine Loft',
+      'Weatherproof Multi-Faceted Composite Shingle Roof Installation'
+    ],
+    heroImage: '/images/projects/octagonal-house/hero.jpg',
+    mapUrl: 'https://maps.google.com/?q=13.5560,78.5010',
+    mapQuery: '13.5560,78.5010',
+    images: [
+      '/images/projects/octagonal-house/image-1.jpg',
+      '/images/projects/octagonal-house/image-2.jpg',
+      '/images/projects/octagonal-house/image-3.jpg',
+      '/images/projects/octagonal-house/image-4.jpg',
+      '/images/projects/octagonal-house/image-5.jpg',
+      '/images/projects/octagonal-house/image-6.jpg'
+    ]
+  },
+  {
+    id: 'ravi-ceramics',
+    slug: 'ravi-ceramics',
+    num: '17',
+    name: 'Ravi Ceramics',
+    location: 'Karnataka, India',
+    category: 'Custom Structures',
+    shortDescription: 'Bespoke rooftop timber gazebo pavilion and architectural wooden showcase crafted with seasoned Nordic pine, lattice trellis pillars, radial LED ceiling illumination, and built-in planters for Ravi Ceramics in Karnataka.',
+    description: 'Engineered as an exclusive commercial terrace pavilion and architectural timber showcase for Ravi Ceramics in Karnataka, this bespoke wooden gazebo exemplifies Make My Cottage’s craftsmanship in pre-engineered outdoor living structures. Constructed from high-grade, kiln-dried Scandinavian pine, the pavilion features a precision-framed hip roof clad in durable dark asphalt composite shingles, elevated over four sturdy corner posts enveloped by elegant diagonal lattice trellis screens and integrated wooden planter boxes. At twilight, the structure comes alive with concealed radial LED profile light channels integrated along every interior rafter beam, casting an inviting warm glow across the diamond-patterned ceramic tile terrace. The project also encompasses an adjoining grand timber verandah hall featuring vaulted truss ceilings, solid pine wall cladding, and artisanal entrance portals, serving as a signature architectural experience for visitors.',
+    specs: {
+      client: 'Ravi Ceramics',
+      builtUpArea: '450 sq.ft (Gazebo Pavilion & Terrace Suite)',
+      location: 'Karnataka, India',
+      projectType: 'Commercial Rooftop Gazebo Pavilion & Timber Showcase',
+      constructionType: 'Modular Pre-Engineered Pine Timber Gazebo with Trellis Screens',
+      duration: '25 Days',
+      completion: '2024',
+      materials: 'Seasoned Nordic Pine, Architectural Asphalt Shingles, Radial LED Profile Lighting, Walnut Protective Timber Stains, Weather-Resistant Fasteners'
+    },
+    challenge: 'Engineering a stable, wind-resilient timber gazebo pavilion on an exposed commercial rooftop terrace without penetrating the building’s waterproof membrane, while integrating flush hidden electrical conduits for full-rafter LED illumination.',
+    solution: 'Designed a self-ballasted, precision-mortised structural pine base anchored to a raised granite-bordered ceramic tile plinth. Concealed all low-voltage LED electrical lines within routed timber rafter recesses, topped with multi-layered weather-tight asphalt shingles, and balanced structural rigidity with open diagonal lattice screens.',
+    features: [
+      'Modular Scandinavian Pine Rooftop Gazebo Pavilion',
+      'Concealed Radial LED Profile Strip Ceiling Illumination',
+      'Artisanal Diagonal Lattice Trellis Privacy Screens',
+      'Integrated Solid Wood Planter Box Corner Bases in Walnut Stain',
+      'Weather-Tight Multi-Layered Asphalt Composite Hip Roof',
+      'Adjoining Grand Timber Hall with Vaulted Truss Ceilings'
+    ],
+    heroImage: '/images/projects/ravi-ceramics/hero.jpg',
+    mapUrl: 'https://maps.google.com/?q=12.9716,77.5946',
+    mapQuery: '12.9716,77.5946',
+    images: [
+      '/images/projects/ravi-ceramics/image-1.jpg',
+      '/images/projects/ravi-ceramics/image-2.jpg',
+      '/images/projects/ravi-ceramics/image-3.jpg',
+      '/images/projects/ravi-ceramics/image-4.jpg',
+      '/images/projects/ravi-ceramics/image-5.jpg',
+      '/images/projects/ravi-ceramics/image-6.jpg'
+    ]
+  },
+  {
+    id: 'terrace-wooden-cafe',
+    slug: 'terrace-wooden-cafe',
+    num: '18',
+    name: 'Terrace Wooden Cafe',
+    location: 'Bangalore, Karnataka',
+    category: 'Custom Structures',
+    shortDescription: 'Artisanal rooftop wooden cafe and al-fresco timber lounge featuring Nordic pine canopy rafters, continuous perimeter banquette seating, vertical privacy louvers, and warm ambient evening illumination in Bangalore.',
+    description: 'Perched atop a commercial rooftop overlooking the dynamic Bangalore cityscape, the Terrace Wooden Cafe is an artisanal hospitality retreat engineered by Make My Cottage. Transforming an underutilized terrace into a warm, Scandinavian-inspired open-air cafe lounge, the project incorporates a heavy-timber pine pavilion roof with exposed rafters, tongue-and-groove ceiling decking, and slatted vertical privacy screens. The perimeter is lined with custom built-in horizontal pine banquette bench seating, providing patrons with an unobstructed vantage point of the city skyline. To create an enchanting evening atmosphere, the space is layered with multi-tier architectural lighting—including flush warm ceiling downlights, coping-mounted lantern fixtures, and bi-directional wall sconces. Finished with a harmonious blend of patterned Moroccan encaustic ceramic tiles and natural wood planking, the cafe exemplifies rapid modular rooftop construction engineered without piercing the underlying waterproof slab.',
+    specs: {
+      client: 'Commercial Cafe & Rooftop Lounge',
+      builtUpArea: '680 sq.ft (Canopy & Open Terrace Lounge)',
+      location: 'Central Bangalore, Karnataka 560001',
+      projectType: 'Commercial Hospitality Rooftop Wooden Cafe & Lounge',
+      constructionType: 'Pre-Engineered Scandinavian Pine Timber Pavilion & Perimeter Bench System',
+      duration: '28 Days',
+      completion: '2024',
+      materials: 'Seasoned Nordic Pine, Architectural Patterned Ceramic Tiles, Warm LED Downlights & Sconces, Outdoor Weatherproofing Sealants, Heavy-Duty Non-Penetrative Anchors'
+    },
+    challenge: 'Designing and erecting a structural timber dining pavilion and perimeter banquette seating on an active commercial rooftop without compromising the building’s existing waterproofing membrane or exceeding structural dead-load constraints.',
+    solution: 'Utilized a lightweight kiln-dried Nordic pine timber framing system with a non-penetrative ballasted sub-base, routing all electrical conduits discreetly through timber joints. Built continuous perimeter bench seating directly into the parapet cladding, paired with durable encaustic tiles and automated warm multi-zone LED lighting.',
+    features: [
+      'Modular Scandinavian Pine Timber Rooftop Dining Canopy',
+      'Integrated Continuous Perimeter Banquette Bench Seating',
+      'Vertical Slatted Timber Acoustic & Privacy Louver Screen',
+      'Multi-Tier Ambient Evening Lighting with Recessed Downlights & Lanterns',
+      'Dual-Finish Floor with Moroccan Patterned Tiles & Wood Decking',
+      'Non-Penetrative Rooftop Installation Preserving Waterproofing'
+    ],
+    heroImage: '/images/projects/terrace-wooden-cafe/hero.jpg',
+    mapUrl: 'https://maps.google.com/?q=12.9716,77.5946',
+    mapQuery: '12.9716,77.5946',
+    images: [
+      '/images/projects/terrace-wooden-cafe/image-1.jpg',
+      '/images/projects/terrace-wooden-cafe/image-2.jpg',
+      '/images/projects/terrace-wooden-cafe/image-3.jpg',
+      '/images/projects/terrace-wooden-cafe/image-4.jpg',
+      '/images/projects/terrace-wooden-cafe/image-5.jpg',
+      '/images/projects/terrace-wooden-cafe/image-6.jpg',
+      '/images/projects/terrace-wooden-cafe/image-7.jpg'
+    ]
+  },
+  {
+    id: 'velugu-school',
+    slug: 'velugu-school',
+    num: '19',
+    name: 'Velugu School',
+    location: 'Madanapalle, Andhra Pradesh',
+    category: 'Custom Structures',
+    shortDescription: 'Purpose-built solid pine timber special education facility featuring barrier-free wheelchair ramps, acoustic timber classrooms, louvered ventilation windows, and a covered verandah in Madanapalle.',
+    description: 'Commissioned as a dedicated educational sanctuary for Velugu – Special School for Divyangjan (Persons with Disabilities) on the Chintamani–Madanapalle Highway in Madanapalle, Andhra Pradesh, this institutional wooden building exemplifies Make My Cottage’s commitment to socially conscious and biophilic architecture. Constructed entirely from precision-milled Scandinavian pine interlocking logs, the single-story campus incorporates four spacious multi-functional classrooms designed with natural timber acoustics to significantly reduce auditory stress and sensory overload. The facility features a seamless barrier-free concrete ramp for universal wheelchair access, an extended front verandah with handcrafted pine balustrades and integrated planter benches, and custom vertical timber louvered windows that maximize passive cross-ventilation and soft diffused daylight. Finished with non-toxic, eco-friendly protective timber coatings, Velugu School offers students with special needs an uplifting, wholesome, and thermally comfortable learning atmosphere.',
+    specs: {
+      client: 'Velugu – Special School for Divyangjan (PwDs)',
+      builtUpArea: '2,200 sq.ft (Multi-Classroom Campus & Verandah)',
+      location: 'Chintamani–Madanapalle Highway, Madanapalle, Andhra Pradesh 517325',
+      projectType: 'Institutional Wooden School Campus & Special Needs Facility',
+      constructionType: 'Pre-Engineered Nordic Pine Solid Log System & Barrier-Free Verandah',
+      duration: '35 Days',
+      completion: '2024',
+      materials: 'Seasoned Nordic Pine Logs, Corrugated Roof Overhangs, Slatted Timber Louvers, Barrier-Free Concrete Ramps, Non-Toxic Eco Stains'
+    },
+    challenge: 'Delivering an accessible, durable, and sensory-friendly educational facility for children with disabilities on an accelerated timeline, requiring superior thermal insulation, zero sharp masonry surfaces, and gentle natural acoustics to minimize sensory stimulation.',
+    solution: 'Designed and pre-fabricated an interlocking Nordic pine log structure offsite, ensuring smooth rounded timber profiles and natural tactile surfaces. Engineered a full-length covered verandah with wheelchair ramps, passive louvered timber windows, and completed onsite dry erection in just 35 days without noisy heavy machinery.',
+    features: [
+      'Pre-Engineered Nordic Pine Solid Log School Facility',
+      'Fully Barrier-Free Wheelchair Accessible Ramp & Wide Verandah',
+      'Acoustically Soothing Natural Wood Sensory Classroom Interiors',
+      'Slatted Timber Louvered Windows for Natural Airflow & Shading',
+      'Covered Perimeter Verandah with Handcrafted Balustrade & Benches',
+      'Rapid Eco-Friendly Construction Completed in 35 Days'
+    ],
+    heroImage: '/images/projects/velugu-school/hero.jpg',
+    mapUrl: 'https://maps.google.com/?q=13.5560,78.5010',
+    mapQuery: '13.5560,78.5010',
+    images: [
+      '/images/projects/velugu-school/image-1.jpg',
+      '/images/projects/velugu-school/image-2.jpg',
+      '/images/projects/velugu-school/image-3.jpg',
+      '/images/projects/velugu-school/image-4.jpg',
+      '/images/projects/velugu-school/image-5.jpg'
+    ]
+  },
+  {
+    id: 'x-cottage',
+    slug: 'x-cottage',
+    num: '20',
+    name: 'X Cottage',
+    location: 'Nandi Hills, Karnataka',
+    category: 'Cottage',
+    shortDescription: 'Elevated two-story hillside stilt cottage featuring solid Scandinavian pine log construction, cantilevered viewing deck, external timber staircase, and panoramic foothills vista of Nandi Hills.',
+    description: 'Set against the majestic monolithic granite peak of Nandi Hills in Karnataka, X Cottage is a premier two-story elevated timber stilt villa engineered by Make My Cottage. Raised on a reinforced structural steel-and-timber stilt foundation to capture unimpeded valley views and natural mountain breezes, the residence is built from kiln-seasoned Nordic pine interlocking log walls finished in a luxurious deep walnut exterior stain. The upper floor boasts a private master suite with natural pine interiors, wood-framed casement windows with pediment headers, and a cantilevered outdoor viewing deck accessible via a handcrafted external timber staircase. Below, the sheltered ground-level pavilion features an arched wooden lattice lounge, dining patio, and direct access to a private landscaped lawn and rock garden. Designed as an idyllic weekend holiday home and nature retreat, X Cottage harmonizes structural resilience, alpine aesthetics, and sustainable timber craftsmanship.',
+    specs: {
+      client: 'Private Holiday Villa / Weekend Retreat',
+      builtUpArea: '1,250 sq.ft (Elevated Stilt Cottage & Deck)',
+      location: 'Foothills of Nandi Hills, Chikkaballapur District, Karnataka 562101',
+      projectType: 'Elevated Stilt Wooden Cottage & Weekend Villa',
+      constructionType: 'Hybrid Steel Stilt Plinth & Interlocking Solid Nordic Pine Log System',
+      duration: '45 Days',
+      completion: '2024',
+      materials: 'Seasoned Nordic Pine Logs, Engineered Steel Stilt Framework, Corrugated Composite Roofing, Teakwood External Staircase, Weatherproof Walnut Stains'
+    },
+    challenge: 'Erecting an elevated double-story timber cottage on a sloping hillside plot with high seasonal wind exposure, requiring robust structural stilt anchoring and rapid dry assembly without disturbing the surrounding valley terrain.',
+    solution: 'Engineered a hybrid structural steel column stilt base anchored into concrete pile foundations, upon which a CNC pre-cut interlocking Nordic pine log chalet was assembled. Added a cantilevered viewing balcony, exterior open-riser staircase with secure balustrades, and a deep-eave burgundy pitched hip roof with thermal underlayment.',
+    features: [
+      'Elevated Steel & Timber Stilt Foundation for Panoramic Mountain Views',
+      'Seasoned Nordic Pine Solid Tongue-and-Groove Log Walls',
+      'Cantilevered First-Floor Viewing Balcony with Handcrafted Railings',
+      'External Open-Riser Timber Staircase with Midway Landing',
+      'Sheltered Ground-Floor Arched Lattice Garden Lounge',
+      'Luxurious Deep Walnut Weatherproof Finish with Accent Night Lighting'
+    ],
+    heroImage: '/images/projects/x-cottage/hero.jpg',
+    mapUrl: 'https://maps.google.com/?q=13.3702,77.6835',
+    mapQuery: '13.3702,77.6835',
+    images: [
+      '/images/projects/x-cottage/image-1.jpg',
+      '/images/projects/x-cottage/image-2.jpg',
+      '/images/projects/x-cottage/image-3.jpg',
+      '/images/projects/x-cottage/image-4.jpg',
+      '/images/projects/x-cottage/image-5.jpg',
+      '/images/projects/x-cottage/image-6.jpg',
+      '/images/projects/x-cottage/image-7.jpg'
+    ]
   }
 ];
