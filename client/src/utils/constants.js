@@ -434,47 +434,6 @@ export const PROJECTS_DATA = [
     ]
   },
   {
-    id: 'the-courtyard',
-    slug: 'the-courtyard',
-    num: '07',
-    name: 'The Courtyard',
-    location: 'Mokila, Shankarpally / Venkatapur, Telangana',
-    category: 'Luxury Courtyard Villa & Wooden Estate',
-    shortDescription: 'Expansive 10,000 sq.ft contemporary courtyard villa featuring open-to-sky living, architectural timber pergola louvers, and private rooftop pool with timber sun deck.',
-    description: 'Situated in the prime luxury villa hub of Mokila near Shankarpally and Venkatapur, The Courtyard is an exquisite 10,000 sq.ft contemporary architectural estate crafted by Make My Cottage. Reimagining traditional Indian courtyard living through modern architectural woodwork and precision engineering, the estate features an open-to-sky central courtyard, precision-milled timber pergola louvers casting geometric shade patterns, expansive cantilevered terraces, and a private rooftop swimming pool with integrated kids pool and timber sun deck overlooking serene panoramic surroundings.',
-    specs: {
-      client: 'The Courtyard Villa',
-      builtUpArea: '10,000 sq.ft',
-      location: 'C5QP+WH8, Mokila, Telangana 501203',
-      projectType: 'Luxury Courtyard Villa & Wooden Estate',
-      constructionType: 'Heavy Timber Pergola Framing, Post-and-Beam & Double Glazing',
-      duration: '90 Days',
-      completion: '2024',
-      materials: 'Seasoned Teakwood, Pressure-Treated Pine Louvers, Toughened Structural Glass, Anti-Skid Timber Decking'
-    },
-    challenge: 'Engineering an expansive 10,000 sq.ft contemporary villa estate combining an open-to-sky central courtyard layout with heavy timber cantilevered pergola overhangs and an elevated rooftop swimming pool requiring specialized waterproofing and structural load balancing.',
-    solution: 'Engineered high-load timber and steel composite framing for the cantilevered roof pergolas with solar-optimized louver angles for natural stack-effect cooling. The rooftop pool deck was constructed with multi-tier elastomeric polyurethane waterproofing, anti-skid seasoned timber decking, and concealed stormwater drainage channels.',
-    features: [
-      'Open-to-Sky Central Living Courtyard',
-      '10,000 sq.ft Contemporary Luxury Villa Layout',
-      'Private Rooftop Swimming Pool & Kids Pool',
-      'Architectural Timber Pergola & Solar Louvers',
-      'Weatherproof Teakwood Decks & Glass Balconies',
-      'Turnkey Engineering Delivered in 90 Days'
-    ],
-    heroImage: '/images/projects/the-courtyard/hero.jpg',
-    mapUrl: 'https://maps.app.goo.gl/jBEmceYTSv4Md1ca7',
-    mapQuery: '17.4397875,78.1864531',
-    images: [
-      '/images/projects/the-courtyard/image-1.jpg',
-      '/images/projects/the-courtyard/image-2.jpg',
-      '/images/projects/the-courtyard/image-3.jpg',
-      '/images/projects/the-courtyard/image-4.jpg',
-      '/images/projects/the-courtyard/image-5.jpg',
-      '/images/projects/the-courtyard/image-6.jpg'
-    ]
-  },
-  {
     id: 'ravipati-kalyana-mandapam',
     slug: 'ravipati-kalyana-mandapam',
     num: '08',
@@ -639,8 +598,8 @@ export const PROJECTS_DATA = [
     id: 'kanakamamidi',
     slug: 'kanakamamidi',
     num: '12',
-    name: 'Kanakamamidi',
-    location: 'Kanakamamidi, Moinabad / Chevella, Telangana',
+    name: 'Farm House Cottage',
+    location: 'Kanakamamidi',
     category: 'Farmhouse Cottage',
     shortDescription: 'Serene solid timber farmhouse cottage featuring a covered pergola-style verandah porch, gabled pine rooflines, and rapid turnkey pre-engineered woodcraft in Kanakamamidi.',
     description: 'Located in the scenic countryside of Kanakamamidi near Moinabad and Chevella, this handcrafted wooden farmhouse retreat reflects Make My Cottage’s signature rural leisure engineering. Featuring solid Nordic pine log wall construction, an integrated covered pergola-style verandah porch with timber balustrades, an expansive gabled timber roof structure, and natural cross-ventilation window openings, this cottage was conceived as a restful weekend sanctuary for farmland living. Engineered on an elevated damp-proof foundation plinth, the residence delivers superior thermal insulation during hot Deccan summers and a cozy, warmly illuminated retreat at twilight.',
@@ -1002,6 +961,168 @@ export const PROJECTS_DATA = [
       '/images/projects/x-cottage/image-5.jpg',
       '/images/projects/x-cottage/image-6.jpg',
       '/images/projects/x-cottage/image-7.jpg'
+    ]
+  },
+  {
+    id: 'dsr-wooden-cottage',
+    slug: 'dsr-wooden-cottage',
+    num: '20',
+    name: 'DSR Wooden Cottage',
+    location: 'Kukatpally, Hyderabad, Telangana',
+    category: 'Cottage',
+    shortDescription: 'Bespoke rooftop wooden cottage retreat featuring twin gabled Scandinavian pine chalets, private four-poster canopy suite, and an illuminated glass pergola terrace lounge in Kukatpally, Hyderabad.',
+    description: 'Situated in the vibrant urban landscape of Kukatpally, Hyderabad, DSR Wooden Cottage is an exclusive rooftop retreat crafted by Make My Cottage. Transforming an expansive private terrace into a tranquil Scandinavian haven, the project features twin interconnected gabled wooden cottages constructed from seasoned Nordic pine tongue-and-groove logs. Each chalet incorporates exposed king-post roof trusses, double-glazed sliding glass portals, and high-efficiency thermal insulation that shields the interiors from Hyderabad’s intense summer heat. Inside, the cottage hosts a luxurious master suite centered around a handcrafted wooden four-poster canopy bed with romantic draping, custom cabinetry, smart entertainment wall, chevron-patterned wood floors, and modern ensuite comforts. Outside, an expansive terrace lounge extends beneath a contemporary glass-roofed pergola adorned with warm rope pendant lights, wicker coffee seating, a cozy hanging egg chair, and lush perimeter planters overlooking the cityscape.',
+    specs: {
+      client: 'Private Rooftop Residence / DSR Estate',
+      builtUpArea: '1,100 sq.ft (Twin Cottages & Terrace Lounge)',
+      location: 'Kukatpally, Hyderabad, Telangana 500072',
+      projectType: 'Rooftop Wooden Cottage & Private Terrace Retreat',
+      constructionType: 'Pre-Engineered Scandinavian Pine Solid Log System & Glass Pergola',
+      duration: '35 Days',
+      completion: '2024',
+      materials: 'Seasoned Nordic Pine Logs, King-Post Timber Trusses, Structural Glass Pergola, Four-Poster Hardwood Bed, Thermal Roof Insulation, Weatherproof Exterior Stains'
+    },
+    challenge: 'Erecting two fully equipped, self-contained wooden cottages and a glass-covered terrace lounge atop an existing multi-story residential building without exceeding terrace structural load allowances or puncturing the waterproof roof slab.',
+    solution: 'Engineered lightweight precision-milled Nordic pine modular wall logs with zero heavy masonry construction. Secured the structural framework via a non-penetrative ballasted timber deck plinth, integrated hidden conduits for air conditioning and lighting, and capped the outdoor patio with an insulated glass pergola system.',
+    features: [
+      'Twin Interconnected Nordic Pine Gabled Rooftop Cottages',
+      'Handcrafted Four-Poster Canopy Master Bed Suite with Drapes',
+      'Vaulted Exposed Rafter Ceilings with King-Post Gable Trusses',
+      'Covered Glass Pergola Terrace Lounge with Ambient Rope Lighting',
+      'Large Double-Glazed Sliding Glass Balcony Portals',
+      'Non-Penetrative Rooftop Installation Preserving Waterproofing'
+    ],
+    heroImage: '/images/projects/dsr-wooden-cottage/hero.jpg',
+    mapUrl: 'https://maps.google.com/?q=17.4850,78.4080',
+    mapQuery: '17.4850,78.4080',
+    images: [
+      '/images/projects/dsr-wooden-cottage/image-1.jpg',
+      '/images/projects/dsr-wooden-cottage/image-2.jpg',
+      '/images/projects/dsr-wooden-cottage/image-3.jpg',
+      '/images/projects/dsr-wooden-cottage/image-4.jpg',
+      '/images/projects/dsr-wooden-cottage/image-5.jpg',
+      '/images/projects/dsr-wooden-cottage/image-6.jpg'
+    ]
+  },
+  {
+    id: 'trinayam-wellness',
+    slug: 'trinayam-wellness',
+    num: '21',
+    name: 'Trinayam Wellness Centre and Resorts',
+    location: 'Kadapa, Andhra Pradesh',
+    category: 'Resort Cottage',
+    shortDescription: 'Holistic wooden wellness resort and yoga retreat in Kadapa featuring a multi-tiered shingle-roofed timber meditation pavilion, sunlit A-frame gable cottages, swimming pool deck, and Warli-accented dining halls.',
+    description: 'Nestled against the serene, sun-drenched hillocks of Kadapa in Andhra Pradesh, Trinayam Wellness Centre and Resorts is a holistic timber sanctuary crafted by Make My Cottage. Welcoming guests through a bespoke backlit entrance gate framed by illuminated laser-cut tree sculptures and chevron-braced timber doors, the resort unfolds along a central stone promenade lined with lush lawns. At the heart of the estate stands a grand, multi-tiered open-air wooden yoga and meditation pavilion crowned with slate-grey architectural shingles and warm-stained pine balustrades. Surrounding the manicured greens are private wooden wellness cottages featuring dramatic triangular A-frame gable windows, vaulted exposed-rafter ceilings, and tranquil timber suites, alongside a clerestory-ventilated dining hall adorned with folk Warli murals and a refreshing resort swimming pool with an integrated mosaic kids’ zone.',
+    specs: {
+      client: 'Trinayam Wellness Centre & Resorts',
+      builtUpArea: '8,500 sq.ft (Pavilion, Wellness Cottages & Pool Deck)',
+      location: 'Kadapa, YSR District, Andhra Pradesh 516001',
+      projectType: 'Holistic Wellness Resort, Yoga Pavilion & Timber Cottages',
+      constructionType: 'Multi-Tiered Solid Pine Pavilion, Clerestory Timber Halls & Insulated Log Cottages',
+      duration: '75 Days',
+      completion: '2024',
+      materials: 'Seasoned Nordic Pine, Architectural Slate-Grey Asphalt Shingles, Toughened Gable Glass, Thermal Roof Decking, Natural Protective Wood Stains, Backlit Laser-Cut Steel Gate'
+    },
+    challenge: 'Creating a tranquil, thermally comfortable holistic wellness campus capable of withstanding Kadapa’s warm Rayalaseema summers while integrating a large-span open-air yoga pavilion, naturally lit residential cottages, and a poolside leisure zone.',
+    solution: 'Engineered high-volume multi-tiered hip roofs with heat-reflective shingle cladding and clerestory roof monitors for continuous passive stack ventilation. Combined solid pine log walls with expansive triangular gable glazing and shaded sit-out verandahs, delivering a cool, biophilic healing environment in 75 days.',
+    features: [
+      'Multi-Tiered Open-Air Wooden Yoga & Meditation Pavilion',
+      'Sunlit Timber Wellness Cottages with Triangular Gable Windows',
+      'Resort Swimming Pool with Integrated Mosaic Kids Zone',
+      'Clerestory-Ventilated Dining Hall with Folk Warli Murals',
+      'Illuminated Backlit Entrance Gate with Laser-Cut Tree Pillars',
+      'Landscaped Lawns, Thatched Garden Swing & Stone Promenades'
+    ],
+    heroImage: '/images/projects/trinayam-wellness/hero.jpg',
+    mapUrl: 'https://maps.google.com/?q=14.4673,78.8242',
+    mapQuery: '14.4673,78.8242',
+    images: [
+      '/images/projects/trinayam-wellness/image-1.jpg',
+      '/images/projects/trinayam-wellness/image-2.jpg',
+      '/images/projects/trinayam-wellness/image-3.jpg',
+      '/images/projects/trinayam-wellness/image-4.jpg',
+      '/images/projects/trinayam-wellness/image-5.jpg',
+      '/images/projects/trinayam-wellness/image-6.jpg'
+    ]
+  },
+  {
+    id: 'vsr-wind-wave-resorts',
+    slug: 'vsr-wind-wave-resorts',
+    num: '22',
+    name: 'VSR Wind Wave Resorts',
+    location: 'Madanapalle, Andhra Pradesh',
+    category: 'Resort Cottage',
+    shortDescription: 'Hillside boutique resort in Madanapalle featuring elevated solid pine timber cottages under tall eucalyptus trees, a two-story timber-clad lounge deck, and landscaped fire-pit courtyards.',
+    description: 'Set amidst mature eucalyptus groves in the cool hill-station climate of Madanapalle, Andhra Pradesh, VSR Wind Wave Resorts is a boutique hospitality retreat crafted by Make My Cottage. Welcoming guests through a stone-pillared timber gateway topped with a traditional tiled canopy, the resort centers around a cluster of elevated solid Nordic pine cottages raised on concrete plinths. Each chalet features a gabled king-post porch, handcrafted wooden balustrades, and double French doors opening from warm, vaulted-ceiling suites onto private sit-out decks. Outside, a manicured checkerboard stone-and-lawn courtyard with twin stone fire-pit enclosures invites evening gatherings, complemented by a two-story timber-and-steel bistro lounge ("ON the Rocks") illuminated with recessed warm ceiling spotlights.',
+    specs: {
+      client: 'VSR Wind Wave Resorts',
+      builtUpArea: '4,200 sq.ft (3 Resort Cottages, Bistro Lounge & Courtyard)',
+      location: 'Madanapalle, Annamayya District, Andhra Pradesh 517325',
+      projectType: 'Boutique Hillside Resort Cottages & Timber Bistro Lounge',
+      constructionType: 'Elevated Plinth Solid Pine Log Cottages & Hybrid Timber-Steel Lounge',
+      duration: '55 Days',
+      completion: '2024',
+      materials: 'Seasoned Nordic Pine Logs, Deep Walnut & Natural Timber Stains, Stone Masonry Plinths, Architectural Shingles, Structural Steel & Glass'
+    },
+    challenge: 'Designing and constructing a multi-unit boutique resort cluster on sloped hillside terrain surrounded by mature eucalyptus trees, preserving root systems while creating level outdoor social courtyards and a two-story dining deck.',
+    solution: 'Elevated each timber cottage on isolated pier plinths to protect existing tree roots and natural drainage, linking them with a permeable checkerboard grass-and-stone courtyard and twin masonry fire-pits. Paired the warm walnut-stained chalets with a double-height timber-clad bistro deck.',
+    features: [
+      'Elevated Solid Nordic Pine Chalets with Gabled King-Post Porches',
+      'Vaulted Tongue-and-Groove Timber Suites with Double French Doors',
+      'Two-Story Timber & Steel "ON the Rocks" Bistro Lounge Deck',
+      'Checkerboard Stone-and-Grass Courtyard with Twin Fire-Pit Enclosures',
+      'Stone-Pillared Resort Entrance Gate with Tiled Timber Canopy',
+      'Tree-Preserving Pier Plinth Engineering Completed in 55 Days'
+    ],
+    heroImage: '/images/projects/vsr-wind-wave-resorts/hero.jpg',
+    mapUrl: 'https://maps.google.com/?q=13.5560,78.5010',
+    mapQuery: '13.5560,78.5010',
+    images: [
+      '/images/projects/vsr-wind-wave-resorts/image-1.jpg',
+      '/images/projects/vsr-wind-wave-resorts/image-2.jpg',
+      '/images/projects/vsr-wind-wave-resorts/image-3.jpg',
+      '/images/projects/vsr-wind-wave-resorts/image-4.jpg',
+      '/images/projects/vsr-wind-wave-resorts/image-5.jpg'
+    ]
+  },
+  {
+    id: 'the-woodz-resorts',
+    slug: 'the-woodz-resorts',
+    num: '23',
+    name: 'The Woodz Resorts',
+    location: 'Madanapalle, Andhra Pradesh',
+    category: 'Resort Cottage',
+    shortDescription: 'Forest-canopy wooden resort in Madanapalle featuring an A-frame glazed reception lodge, stone-plinth solid pine guest cottages, and twin-track woodland pathways.',
+    description: 'Tucked deep within a mist-kissed woodland grove near Madanapalle in Andhra Pradesh, The Woodz Resorts is an immersive eco-hospitality retreat engineered by Make My Cottage. Guests enter beneath a custom-crafted timber gateway bearing the resort’s wood-cut emblem, following twin stone-and-grass tracks lined with mature forest trees. At the heart of the sanctuary sits a striking central reception lodge crowned with a steep A-frame glazed gable, clerestory transom windows, and panoramic lounge glass overlooking manicured lawns. Along the wooded slope, a row of individual solid Nordic pine guest cottages sits elevated on rugged stone masonry plinths, each offering a warm-lit gabled entrance porch, French mullioned windows, and serene timber-clad bedrooms with picture windows framing the surrounding forest.',
+    specs: {
+      client: 'The Woodz Resorts',
+      builtUpArea: '6,400 sq.ft (Central Lodge & Forest Cottage Row)',
+      location: 'Madanapalle, Annamayya District, Andhra Pradesh 517325',
+      projectType: 'Forest Resort, Central Reception Lodge & Timber Guest Cottages',
+      constructionType: 'Pre-Engineered Nordic Pine Log System on Stone Masonry Plinths',
+      duration: '65 Days',
+      completion: '2024',
+      materials: 'Seasoned Nordic Pine Logs, Stone Masonry Retaining Plinths, Structural Gable Glass, Corrugated Roofing, Natural Protective Timber Stains'
+    },
+    challenge: 'Developing a multi-cottage forest resort along a sloped, densely wooded hillside without clear-cutting mature trees or disturbing natural monsoon runoff.',
+    solution: 'Constructed stepped stone masonry retaining plinths to anchor each pre-fabricated pine cottage cleanly above the forest floor, connected by permeable twin-track stone-and-grass pathways that preserve root systems and natural drainage.',
+    features: [
+      'A-Frame Glazed Central Reception Lodge with Clerestory Transoms',
+      'Row of Stone-Plinth Solid Nordic Pine Forest Guest Cottages',
+      'Custom Timber Entrance Archway with Wood-Cut Resort Signage',
+      'Cozy Pine-Clad Guest Suites with Forest-View Picture Windows',
+      'Warm-Lit Gabled Entry Porches & French Mullioned Windows',
+      'Permeable Twin-Track Stone & Grass Woodland Pathways'
+    ],
+    heroImage: '/images/projects/the-woodz-resorts/hero.jpg',
+    mapUrl: 'https://maps.google.com/?q=13.5560,78.5010',
+    mapQuery: '13.5560,78.5010',
+    images: [
+      '/images/projects/the-woodz-resorts/image-1.jpg',
+      '/images/projects/the-woodz-resorts/image-2.jpg',
+      '/images/projects/the-woodz-resorts/image-3.jpg',
+      '/images/projects/the-woodz-resorts/image-4.jpg',
+      '/images/projects/the-woodz-resorts/image-5.jpg'
     ]
   }
 ];

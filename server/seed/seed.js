@@ -133,8 +133,8 @@ const seedData = async () => {
         order: 9
       },
       {
-        name: 'Kanakamamidi',
-        location: 'Kanakamamidi, Moinabad / Chevella, Telangana',
+        name: 'Farm House Cottage',
+        location: 'Kanakamamidi',
         type: 'Farm House',
         description: 'Serene solid timber farmhouse cottage featuring a covered pergola-style verandah porch, gabled pine rooflines, and rapid turnkey pre-engineered woodcraft in Kanakamamidi.',
         shortDescription: 'Solid pine timber farmhouse cottage with pergola verandah.',
@@ -230,6 +230,50 @@ const seedData = async () => {
         status: 'completed',
         featured: true,
         order: 18
+      },
+      {
+        name: 'DSR Wooden Cottage',
+        location: 'Kukatpally, Hyderabad, Telangana',
+        type: 'Cottage',
+        description: 'Bespoke rooftop wooden cottage retreat featuring twin gabled Scandinavian pine chalets, private four-poster canopy suite, and an illuminated glass pergola terrace lounge in Kukatpally, Hyderabad.',
+        shortDescription: 'Rooftop wooden cottage & private terrace retreat in Kukatpally, Hyderabad.',
+        specifications: { builtUpArea: '1,100 sq ft', locationType: 'Rooftop Terrace Estate', projectType: 'Cottage', constructionType: 'Solid Pine Timber Logs & Glass Pergola', completion: '2024', materials: ['Nordic Pine', 'Glass Pergola', 'Four-Poster Bed', 'Thermal Insulation'] },
+        status: 'completed',
+        featured: true,
+        order: 19
+      },
+      {
+        name: 'Trinayam Wellness Centre and Resorts',
+        location: 'Kadapa, Andhra Pradesh',
+        type: 'Resort Cottage',
+        description: 'Holistic wooden wellness resort and yoga retreat in Kadapa featuring a multi-tiered shingle-roofed timber meditation pavilion, sunlit A-frame gable cottages, swimming pool deck, and Warli-accented dining halls.',
+        shortDescription: 'Holistic wooden wellness resort & yoga retreat in Kadapa.',
+        specifications: { builtUpArea: '8,500 sq ft', locationType: 'Wellness Resort Campus', projectType: 'Resort Cottage', constructionType: 'Multi-Tiered Solid Pine Pavilion & Timber Cottages', completion: '2024', materials: ['Nordic Pine', 'Architectural Shingles', 'Gable Glass', 'Natural Wood Stains'] },
+        status: 'completed',
+        featured: true,
+        order: 20
+      },
+      {
+        name: 'VSR Wind Wave Resorts',
+        location: 'Madanapalle, Andhra Pradesh',
+        type: 'Resort Cottage',
+        description: 'Hillside boutique resort in Madanapalle featuring elevated solid pine timber cottages under tall eucalyptus trees, a two-story timber-clad lounge deck, and landscaped fire-pit courtyards.',
+        shortDescription: 'Boutique hillside wooden resort cottages & bistro lounge in Madanapalle.',
+        specifications: { builtUpArea: '4,200 sq ft', locationType: 'Hillside Resort Estate', projectType: 'Resort Cottage', constructionType: 'Elevated Plinth Pine Log Cottages & Timber Lounge', completion: '2024', materials: ['Nordic Pine', 'Stone Masonry Plinths', 'Walnut Stains', 'Steel & Glass'] },
+        status: 'completed',
+        featured: true,
+        order: 21
+      },
+      {
+        name: 'The Woodz Resorts',
+        location: 'Madanapalle, Andhra Pradesh',
+        type: 'Resort Cottage',
+        description: 'Forest-canopy wooden resort in Madanapalle featuring an A-frame glazed reception lodge, stone-plinth solid pine guest cottages, and twin-track woodland pathways.',
+        shortDescription: 'Forest-canopy wooden resort & A-frame lodge in Madanapalle.',
+        specifications: { builtUpArea: '6,400 sq ft', locationType: 'Forest Hillside Resort', projectType: 'Resort Cottage', constructionType: 'Nordic Pine Log System on Stone Masonry Plinths', completion: '2024', materials: ['Nordic Pine', 'Stone Masonry Plinths', 'Gable Glass', 'Natural Stains'] },
+        status: 'completed',
+        featured: true,
+        order: 22
       }
     ]);
 
