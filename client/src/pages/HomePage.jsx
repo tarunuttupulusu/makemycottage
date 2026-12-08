@@ -67,6 +67,11 @@ const HomePage = () => {
     const video = videoRef.current;
     if (!video) return;
 
+    // Enforce strict mute so no audio ever plays
+    video.muted = true;
+    video.defaultMuted = true;
+    video.volume = 0;
+
     // Ensure immediate playback and hardware acceleration
     const playPromise = video.play();
     if (playPromise !== undefined) {
@@ -92,8 +97,8 @@ const HomePage = () => {
           01 — HERO SECTION (Exact Bildora Screenshot Clone)
       ========================================================================= */}
       <section className="relative w-full p-3 sm:p-4 md:p-5">
-        <div className="relative min-h-[calc(100vh-1.5rem)] sm:min-h-[calc(100vh-2rem)] md:min-h-[calc(100vh-2.5rem)] w-full rounded-[28px] sm:rounded-[32px] overflow-hidden flex flex-col justify-center items-center text-center px-4 sm:px-6 shadow-sm bg-stone-900">
-          {/* Native 1080p Full-HD Video Background: Autoplays instantly, infinite seamless loop, zero player controls, zero buffering */}
+        <div className="relative h-[calc(100vh-1.5rem)] sm:h-[calc(100vh-2rem)] md:h-[calc(100vh-2.5rem)] min-h-[600px] w-full rounded-[28px] sm:rounded-[32px] overflow-hidden flex flex-col justify-end items-center text-center px-4 sm:px-6 shadow-sm bg-stone-900">
+          {/* Native 1080p Full-HD Video Background: Strictly muted, autoplays & loops seamlessly, fits viewport across all devices */}
           <div className="absolute inset-0 w-full h-full overflow-hidden z-0 pointer-events-none select-none bg-stone-900">
             <video
               ref={videoRef}
@@ -102,50 +107,17 @@ const HomePage = () => {
               muted
               playsInline
               preload="auto"
-              className="absolute inset-0 w-full h-full object-cover scale-[1.12] origin-center pointer-events-none select-none brightness-[1.15] contrast-[1.05]"
+              className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none select-none brightness-[1.08] contrast-[1.04]"
             >
-              <source src="https://res.cloudinary.com/h5vyav19/video/upload/v1791962110/11841270-hd_1920_1080_60fps.mp4" type="video/mp4" />
+              <source src="/videos/hero-custom.mp4" type="video/mp4" />
             </video>
           </div>
           
           {/* Soft Vignette Overlay to maintain bright visuals while keeping text legible */}
-          <div className="absolute inset-0 z-0 bg-gradient-to-b from-black/30 via-transparent to-black/35 pointer-events-none" />
+          <div className="absolute inset-0 z-0 bg-gradient-to-b from-black/35 via-black/15 to-black/45 pointer-events-none" />
 
-          {/* Centered Content Container */}
-          <div className="relative z-10 max-w-4xl mx-auto flex flex-col items-center pt-24 pb-16 px-4">
-            
-
-
-
-            {/* Main Headline (FoldText 3D Unfolding Animation) */}
-            <h1 className="font-sans text-5xl sm:text-7xl md:text-8xl lg:text-[5.8rem] font-medium text-white tracking-tight leading-[1.05] mb-6 drop-shadow-md text-center">
-              <FoldText
-                text={"We Build What\nMoves You\nForward."}
-                splitBy="char"
-                hinge="top"
-                trigger="mount"
-                duration={0.7}
-                stagger={0.035}
-                ease="power3.out"
-                perspective={700}
-                creaseShading={0.55}
-                color="#ffffff"
-                fontSize="inherit"
-                fontWeight="inherit"
-                className="text-center"
-              />
-            </h1>
-
-            {/* Supporting Text (Exact paragraph from Screenshot) */}
-            <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, delay: 0.2 }}
-              className="text-base sm:text-lg md:text-xl text-white/90 font-light max-w-2xl leading-relaxed mb-10 drop-shadow-sm"
-            >
-              Make My Cottage brings together expert craftsmanship, thoughtful planning, and reliable execution to create spaces made to perform, endure, and inspire.
-            </motion.p>
-
+          {/* Bottom-Aligned Content Container */}
+          <div className="relative z-10 max-w-4xl mx-auto flex flex-col items-center pb-8 sm:pb-10 md:pb-12 px-4">
             {/* CTA Button (Exact White Pill Button from Screenshot: Build With Us →) */}
             <motion.div
               initial={{ opacity: 0, scale: 0.95 }}
