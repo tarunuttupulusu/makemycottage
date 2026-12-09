@@ -14,6 +14,9 @@ connectDB();
 
 const app = express();
 
+// Behind Vercel's proxy: trust the first hop so rate limiting sees the real client IP
+app.set('trust proxy', 1);
+
 // Body parser
 app.use(express.json({ limit: '10mb' }));
 app.use(express.urlencoded({ extended: true, limit: '10mb' }));

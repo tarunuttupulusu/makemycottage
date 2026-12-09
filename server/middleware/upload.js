@@ -2,8 +2,12 @@ const multer = require('multer');
 const path = require('path');
 const fs = require('fs');
 
-// Ensure uploads directory exists
-const uploadsDir = path.join(__dirname, '../uploads');
+// Ensure uploads directory exists.
+// On Vercel the deployment filesystem is read-only, so only the temp dir is writable
+// (files there are not persistent and are not served publicly).
+const uploadsDir = process.env.VERCEL
+    ? path.join(require('os').tmpdir(), 'uploads')
+    : path.join(__dirname, '../uploads');
 if (!fs.existsSync(uploadsDir)) {
     fs.mkdirSync(uploadsDir, { recursive: true });
 }
